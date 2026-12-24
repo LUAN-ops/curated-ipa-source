@@ -1,0 +1,42 @@
+name: Update AltStore source
+
+on:
+  schedule:
+    # Daily at 03:17 UTC (11:17 Asia/Shanghai)
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate / update source.json
+        run: python3 scripts/update_source.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- source.json; then
+            echo "source.json unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          VERSION="$(python3 -c "import json; print(json.load(open('source.json'))['apps'][0]['versions'][0]['version'])")"
+          git add source.json
+          git commit -m "Update Yingxia source to ${VERSION}"
+          git push
