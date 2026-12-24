@@ -1,0 +1,111 @@
+{
+  "name": "映匣 · 自动源",
+  "identifier": "com.luan-ops.yingxia.source",
+  "apps": [
+    {
+      "name": "映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "Yingxia",
+      "subtitle": "映匣 iOS 版 · 官方直链自动更新",
+      "localizedDescription": "映匣（Yingxia）iOS 版 AltStore / SideStore 软件源。版本信息来自官方 releases.json，IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。",
+      "versions": [
+        {
+          "version": "1.8.65",
+          "buildVersion": "104",
+          "date": "2026-12-24T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.65/Yingxia-1.8.65-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "更省电，更省内存；界面切换更流畅；换源页面更清爽；网盘与共享文件夹；小说和漫画；音乐；看视频；修复",
+          "size": 262319751
+        },
+        {
+          "version": "1.8.64",
+          "buildVersion": "103",
+          "date": "2026-12-24T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.64/Yingxia-1.8.64-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "iPhone 和 iPad 换上新播放器控件；为大屏重新设计：iPad 和 Mac；直播：边看边换台；收藏更好整理；点播源和搜索；下载、网盘视频和弹幕更快；小说、漫画和音乐；节日不再占位置；修复",
+          "size": 261774001
+        },
+        {
+          "version": "1.8.63",
+          "buildVersion": "102",
+          "date": "2026-12-23T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.63/Yingxia-1.8.63-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "修复：触碰播放器时闪退；滑动后封面正常显示；Apple TV：用遥控器选集、找弹幕、换台；漫画：Komga、本地漫画文件和仿真翻页；小说显示插图，朗读不再停顿；视频播放列表；RSS 支持脚本、分类和搜索；从文件导入歌曲；搜索和设置更随心；弹幕和字幕更准确；播放、来源和其他修复",
+          "size": 260469973
+        },
+        {
+          "version": "1.8.61",
+          "buildVersion": "100",
+          "date": "2026-12-22T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Apple TV 上的小说和漫画，重新设计；助手可以管理漫画、小说和音乐源；所有源按计划更新，并说明哪些失败；全新换源面板，作品可自定搜索；“现在观看”可加分类栏目，历史记录随你掌控；字幕优先级、隐藏极速线路，播放中直接选季；检测直播源，记住能播的线路；网盘漫画库与新章节角标；按网络设置音质、歌词模糊与播客新集提醒；小说：更易唤出菜单，阅读进度不再倒退；播放及其他修复",
+          "size": 259463961
+        },
+        {
+          "version": "1.8.59",
+          "buildVersion": "98",
+          "date": "2026-12-21T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "漫画支持 Tachiyomi 和 Mihon 扩展；漫画详情页全新设计；漫画翻译会提前进行；漫画浏览、缓存和保存；全新的点播源概览；搜索范围、固定分组和媒体徽章；播放：画中画接着播、AV1 和多季；播客列表和你自己的音乐服务器；用 AI 语音朗读小说；Apple TV 及其他修复",
+          "size": 255200387
+        },
+        {
+          "version": "1.8.58",
+          "buildVersion": "97",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "“音乐”里可以听播客了；歌单：调整顺序、分享，还有映匣热播；相似歌曲、伴奏版和播放顺序；歌词有了 Apple Music 式动效；iPhone 和 iPad 播放器更简洁；漫画和小说；点播源滑动流畅，登录信息随 iCloud 同步；发现：新增 Prime Video 和迪士尼，加载失败会自动重试；播放修复；储存空间、消息和助手",
+          "size": 251686438
+        },
+        {
+          "version": "1.8.57",
+          "buildVersion": "96",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "订阅再多，点播源页面也不卡死；选“仿真”翻页也能打开小说了；直播断线会自动重连，不再卡死；Apple TV：左右键切换歌曲；播放器：提示条、视频标签和长按加速；在右上角编辑“现在观看”和标签栏；漫画源能通过 Cloudflare 验证；搜索和换源；清理缓存能腾出更多空间；音乐修复；其他修复",
+          "size": 250325534
+        },
+        {
+          "version": "1.8.56",
+          "buildVersion": "95",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "影片推荐语和全新推荐页；“现在观看”显示 TMDB 横幅；更省内存，更少闪退；点播源页面不再卡死；mpv 和 AetherEngine 也能播 HLS 和 MP4；每个用户有自己的漫画；网盘；刷新 B 站推荐；播放修复；音乐：前往歌手和专辑；其他修复",
+          "size": 250201118
+        },
+        {
+          "version": "1.8.55",
+          "buildVersion": "94",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.55/Yingxia-1.8.55-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "把设置一键搬到 Apple TV；用拼音查找点播源；收藏：搜索、排序、置顶和收藏夹；Emby 和 Jellyfin 媒体库；“网盘文件”支持阿里云盘和迅雷；已看剧集标记和按画质排序；预缓冲和网速显示；直播：合并频道和检测线路；翻译内嵌字幕和简介；歌手页面和歌曲缓存；书架和朗读；离线缓存和快捷指令；Mac：“播放”菜单和媒体键；Apple TV：自定义侧边栏；其他修复",
+          "size": 249832869
+        },
+        {
+          "version": "1.8.54",
+          "buildVersion": "93",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.54/Yingxia-1.8.54-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "「发现」打开即显示；画中画与 AetherEngine 修复；完整杜比视界（FEL）；夸克和 UC 网盘原画播放；自己命名的来源分组；字幕与声音同步；字幕语言与字幕样式；全屏方向与自动播放；音乐：音源与播放顺序；播放器、直播与内存；其他修复",
+          "size": 248719673
+        }
+      ],
+      "version": "1.8.65",
+      "buildVersion": "104",
+      "versionDate": "2026-12-24T00:00:00Z",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.65/Yingxia-1.8.65-ios.ipa",
+      "minOSVersion": "17.0",
+      "size": 262319751
+    }
+  ]
+}
