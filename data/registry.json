@@ -24,6 +24,36 @@
       "repo": "Mikasa-san/Samae",
       "category": "utilities",
       "added": "2026-12-26"
+    },
+    "com.example.tvs": {
+      "repo": "yuluoos/TVBox-tvs",
+      "category": "utilities",
+      "added": "2026-12-26"
+    },
+    "com.matthewfecher.SwiftRadio": {
+      "repo": "analogcode/Swift-Radio-Pro",
+      "category": "music",
+      "added": "2026-12-26"
+    },
+    "org.animeko.animeko": {
+      "repo": "open-ani/animeko",
+      "category": "entertainment",
+      "added": "2026-12-26"
+    },
+    "app.fushi.reader": {
+      "repo": "hajisensai/Fushi",
+      "category": "lifestyle",
+      "added": "2026-12-26"
+    },
+    "psyche.kelivo": {
+      "repo": "Chevey339/kelivo",
+      "category": "social",
+      "added": "2026-12-26"
+    },
+    "app.ish.iSH": {
+      "repo": "ish-app/ish",
+      "category": "games",
+      "added": "2026-12-26"
     }
   },
   "rejected": {
@@ -52,6 +82,178 @@
       "date": "2026-12-26"
     },
     "FrizzleM/BreakFree": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "vyvir/althea": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "FouadRaheb/Regram-for-Instagram": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "PlayLoader/PlayLoader": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "namidaco/namida": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "harmonoid/harmonoid": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "cirosantilli/china-dictatorship": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "bilibili/ijkplayer": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "koodo-reader/koodo-reader": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "FolioReader/FolioReaderKit": {
+      "reason": "archived or fork",
+      "date": "2026-12-26"
+    },
+    "gege-circle/.github": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "Aryan-Raj3112/episteme": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "tinode/chat": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "keybase/client": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "Yummypets/YPImagePicker": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "ytakzk/Fusuma": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "avito-tech/Paparazzo": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "GottaYotta/PixelSDK": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "ClientBlue553/camera-bits-photo-mechanic": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "fulldecent/FDTake": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "SilenceLove/HXPhotoPicker": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "ruslanskorb/RSKImageCropper": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "prscX/react-native-photo-editor": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "bevy/photo-editor": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "congnd/FMPhotoPicker": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "imgly/pesdk-ios-examples": {
+      "reason": "archived or fork",
+      "date": "2026-12-26"
+    },
+    "AnyImageKit/AnyImageKit": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "NitrogenZLab/react-native-photo-editor": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "pdcgomes/redlamp": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "cocos2d/cocos2d-x": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "square/PonyDebugger": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "LeoMobileDeveloper/ios-developer-tools": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "microsoft/rnx-kit": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "xamarin/XamarinCommunityToolkit": {
+      "reason": "archived or fork",
+      "date": "2026-12-26"
+    },
+    "dbukowski/DBDebugToolkit": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "vineetchoudhary/Downloader-for-Apple-Developers": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "duraidabdul/LocalConsole": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "AvdLee/RocketSimApp": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "NetEaseGame/iOS-private-api-checker": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "HDB-Li/LLDebugTool": {
+      "reason": "not pushed recently",
+      "date": "2026-12-26"
+    },
+    "krzyzanowskim/ObjectivePGP": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "getappbox/AppBox-iOSAppsWirelessInstallation": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "facebookarchive/remodel": {
+      "reason": "archived or fork",
+      "date": "2026-12-26"
+    },
+    "akemin-dayo/simject": {
       "reason": "no .ipa asset in latest release",
       "date": "2026-12-26"
     }

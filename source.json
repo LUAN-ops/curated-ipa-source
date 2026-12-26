@@ -1,12 +1,12 @@
 {
-  "name": "精选 IPA · 自动源",
+  "name": "精选 IPA 源",
   "identifier": "com.luan-ops.yingxia.source",
   "apps": [
     {
       "name": "映匣",
       "bundleIdentifier": "com.jo32.yingxia.ios",
       "developerName": "Yingxia",
-      "subtitle": "映匣 iOS 版 · 官方直链自动更新",
+      "subtitle": "视频娱乐 · 官方直链自动更新",
       "localizedDescription": "映匣（Yingxia）iOS 版 AltStore / SideStore 软件源。版本信息来自官方 releases.json，IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。",
       "versions": [
         {
@@ -114,7 +114,133 @@
       "versionDate": "2026-12-26T00:00:00Z",
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.66/Yingxia-1.8.66-ios.ipa",
       "minOSVersion": "17.0",
-      "size": 272398401
+      "size": 272398401,
+      "category": "entertainment"
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "subtitle": "视频娱乐 · GitHub 开源 ★22867",
+      "localizedDescription": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform\n\n开源项目：https://github.com/open-ani/animeko（★22867）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/org.animeko.animeko.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "6.4.1",
+          "buildVersion": "6.4.199",
+          "date": "2026-11-18T14:44:06Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+          "size": 48615556,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "6.4.1",
+      "buildVersion": "6.4.199",
+      "versionDate": "2026-11-18T14:44:06Z",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+      "minOSVersion": "16.0",
+      "size": 48615556
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "ish-app",
+      "subtitle": "游戏 · GitHub 开源 ★20939",
+      "localizedDescription": "Linux shell for iOS\n\n开源项目：https://github.com/ish-app/ish（★20939）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/app.ish.iSH.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "494",
+          "date": "2023-05-20T23:52:42Z",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+          "size": 4232682,
+          "minOSVersion": "11.0"
+        }
+      ],
+      "version": "1.3.2",
+      "buildVersion": "494",
+      "versionDate": "2023-05-20T23:52:42Z",
+      "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+      "minOSVersion": "11.0",
+      "size": 4232682
+    },
+    {
+      "name": "Fushi",
+      "bundleIdentifier": "app.fushi.reader",
+      "developerName": "hajisensai",
+      "subtitle": "阅读 · GitHub 开源 ★1278",
+      "localizedDescription": "Immersion language-learning suite: EPUB reader, video subtitle lookup, audiobook sync, and one-tap Anki mining. Android / Windows / macOS / iOS.\n\n开源项目：https://github.com/hajisensai/Fushi（★1278）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/app.fushi.reader.png",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "3.4.2",
+          "buildVersion": "33142",
+          "date": "2026-11-28T21:23:27Z",
+          "downloadURL": "https://github.com/hajisensai/Fushi/releases/download/v3.4.2/fushi-3.4.2-ios.ipa",
+          "size": 104927362,
+          "minOSVersion": "15.1"
+        }
+      ],
+      "version": "3.4.2",
+      "buildVersion": "33142",
+      "versionDate": "2026-11-28T21:23:27Z",
+      "downloadURL": "https://github.com/hajisensai/Fushi/releases/download/v3.4.2/fushi-3.4.2-ios.ipa",
+      "minOSVersion": "15.1",
+      "size": 104927362
+    },
+    {
+      "name": "Swift Radio",
+      "bundleIdentifier": "com.matthewfecher.SwiftRadio",
+      "developerName": "analogcode",
+      "subtitle": "音乐 · GitHub 开源 ★2949",
+      "localizedDescription": "Professional Radio Station App for iOS!\n\n开源项目：https://github.com/analogcode/Swift-Radio-Pro（★2949）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/com.matthewfecher.SwiftRadio.png",
+      "category": "music",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "buildVersion": "40100",
+          "date": "2026-12-21T18:27:46Z",
+          "downloadURL": "https://github.com/analogcode/Swift-Radio-Pro/releases/download/v4.1.0/swift-radio-v4.1.0-unsigned.ipa",
+          "size": 6620881,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "4.1.0",
+      "buildVersion": "40100",
+      "versionDate": "2026-12-21T18:27:46Z",
+      "downloadURL": "https://github.com/analogcode/Swift-Radio-Pro/releases/download/v4.1.0/swift-radio-v4.1.0-unsigned.ipa",
+      "minOSVersion": "17.0",
+      "size": 6620881
+    },
+    {
+      "name": "Kelivo",
+      "bundleIdentifier": "psyche.kelivo",
+      "developerName": "Chevey339",
+      "subtitle": "社交 · GitHub 开源 ★5204",
+      "localizedDescription": "A Flutter LLM Chat Client. Support Mobile & Desktop.\n\n开源项目：https://github.com/Chevey339/kelivo（★5204）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://github.com/Chevey339.png?size=256",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.3.10",
+          "buildVersion": "95",
+          "date": "2026-12-14T04:08:41Z",
+          "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10%2B95.ipa",
+          "size": 55740946,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.3.10",
+      "buildVersion": "95",
+      "versionDate": "2026-12-14T04:08:41Z",
+      "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10%2B95.ipa",
+      "minOSVersion": "15.0",
+      "size": 55740946
     },
     {
       "name": "DLiPA",
@@ -240,6 +366,33 @@
       "downloadURL": "https://github.com/TheResonanceTeam/TrollApps/releases/download/2.3/org.resonance.store_2.3_082724.ipa",
       "minOSVersion": "14.0",
       "size": 5549018
+    },
+    {
+      "name": "TVS",
+      "bundleIdentifier": "com.example.tvs",
+      "developerName": "yuluoos",
+      "subtitle": "侧载工具 · GitHub 开源 ★328",
+      "localizedDescription": "TVBox 类空壳聚合播放器 | Flutter 跨平台：Android TV / 电视盒子 / iOS / iPadOS / macOS | 支持羊壳(PeekPro)订阅、M3U/TXT/JSON 直播源、遥控器 D-pad 适配 | 提供 APK / IPA / DMG 下载\n\n开源项目：https://github.com/yuluoos/TVBox-tvs（★328）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/com.example.tvs.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "5",
+          "date": "2026-12-26T18:28:05Z",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa",
+          "size": 35723153,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.3.0",
+      "buildVersion": "5",
+      "versionDate": "2026-12-26T18:28:05Z",
+      "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa",
+      "minOSVersion": "15.0",
+      "size": 35723153
     }
-  ]
+  ],
+  "subtitle": "每天精选各分类一个高星开源应用 IPA",
+  "description": "每天精选各分类一个高星开源应用 IPA，自动校验后分类收录。覆盖侧载工具、音乐、视频娱乐、阅读、社交、摄影、开发工具、游戏等分类；只收录 GitHub 上星星较多、近期仍在维护、且提供现成 IPA 的开源项目。每个应用加入前都会核实下载地址与 IPA 内的真实包名、版本号和最低 iOS 版本，校验不通过的不收录、不凑数。已收录应用每天自动检查新版，刷新源即可看到更新。本源不托管、不转存安装包，下载直连各项目官方发布地址；签名由你自己的侧载工具处理，侧载前请自行确认来源可信。"
 }
