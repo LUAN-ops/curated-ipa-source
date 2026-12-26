@@ -84,6 +84,11 @@ VERSIONS_KEPT = 5
 
 # Well-known sideloading projects checked first (still fully verified;
 # they count toward the daily quota like any other candidate).
+# Known miscategorisations from search queries: repo -> (category, label)
+CATEGORY_OVERRIDES = {
+    "ish-app/ish": ("developer", "开发工具"),
+}
+
 SEED_REPOS = [
     "LiveContainer/LiveContainer",
     "SideStore/SideStore",
@@ -487,6 +492,11 @@ def update_github_apps(source, registry):
         if app is None:
             continue
         repo_name = record["repo"]
+        if repo_name.lower() in CATEGORY_OVERRIDES:
+            cat, label = CATEGORY_OVERRIDES[repo_name.lower()]
+            app["category"] = cat
+            app["subtitle"] = app.get("subtitle", "").split(" · ")[-1]
+            app["subtitle"] = f"{label} · {app['subtitle']}" if "GitHub" in app["subtitle"] else f"{label} · GitHub 开源"
         try:
             release, asset = latest_ipa_asset(repo_name)
         except urllib.error.HTTPError as exc:
