@@ -1,0 +1,60 @@
+{
+  "apps": {
+    "com.kdt.livecontainer": {
+      "repo": "LiveContainer/LiveContainer",
+      "category": "utilities",
+      "added": "2026-12-26"
+    },
+    "thewonderofyou.Feather": {
+      "repo": "claration/feather",
+      "category": "utilities",
+      "added": "2026-12-26"
+    },
+    "com.ahmedbafkir.dlipa": {
+      "repo": "AhmedBafkir/DLiPA",
+      "category": "utilities",
+      "added": "2026-12-26"
+    },
+    "org.resonance.store": {
+      "repo": "TheResonanceTeam/TrollApps",
+      "category": "utilities",
+      "added": "2026-12-26"
+    },
+    "com.hitori.samae": {
+      "repo": "Mikasa-san/Samae",
+      "category": "utilities",
+      "added": "2026-12-26"
+    }
+  },
+  "rejected": {
+    "SideStore/SideStore": {
+      "reason": "archived or fork",
+      "date": "2026-12-26"
+    },
+    "claration/impactor": {
+      "reason": "archived or fork",
+      "date": "2026-12-26"
+    },
+    "SignTools/SignTools": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "FouadRaheb/Watusi-for-WhatsApp": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "Dadoum/Sideloader": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "bahattinkoc/ipaverse": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    },
+    "FrizzleM/BreakFree": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-26"
+    }
+  },
+  "seen_repos": []
+}

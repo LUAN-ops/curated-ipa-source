@@ -1,5 +1,5 @@
 {
-  "name": "映匣 · 自动源",
+  "name": "精选 IPA · 自动源",
   "identifier": "com.luan-ops.yingxia.source",
   "apps": [
     {
@@ -115,6 +115,131 @@
       "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.66/Yingxia-1.8.66-ios.ipa",
       "minOSVersion": "17.0",
       "size": 272398401
+    },
+    {
+      "name": "DLiPA",
+      "bundleIdentifier": "com.ahmedbafkir.dlipa",
+      "developerName": "AhmedBafkir",
+      "subtitle": "侧载工具 · GitHub 开源 ★1078",
+      "localizedDescription": "An iOS app inspired by the ipatool project. It allows users to download, install, and share App Store applications using their Apple ID, with support for downloading older versions — no jailbreak required.\n\n开源项目：https://github.com/AhmedBafkir/DLiPA（★1078）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/com.ahmedbafkir.dlipa.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "1",
+          "date": "2026-08-03T08:46:29Z",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+          "size": 534245,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "version": "1.4",
+      "buildVersion": "1",
+      "versionDate": "2026-08-03T08:46:29Z",
+      "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+      "minOSVersion": "13.0",
+      "size": 534245
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "claration",
+      "subtitle": "侧载工具 · GitHub 开源 ★5492",
+      "localizedDescription": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.\n\n开源项目：https://github.com/claration/feather（★5492）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/thewonderofyou.Feather.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09T05:49:34Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.10.0",
+      "buildVersion": "2.10.0",
+      "versionDate": "2026-12-09T05:49:34Z",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "minOSVersion": "16.0",
+      "size": 14207944
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "侧载工具 · GitHub 开源 ★15961",
+      "localizedDescription": "Run iOS apps without actually installing them!\n\n开源项目：https://github.com/LiveContainer/LiveContainer（★15961）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/com.kdt.livecontainer.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.8.0",
+      "buildVersion": "3.8.0",
+      "versionDate": "2026-07-17T07:44:20Z",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+      "minOSVersion": "15.0",
+      "size": 4707271
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "侧载工具 · GitHub 开源 ★507",
+      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass\n\n开源项目：https://github.com/Mikasa-san/Samae（★507）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/com.hitori.samae.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.7.1",
+          "buildVersion": "1",
+          "date": "2026-12-22T15:27:07Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.7.1",
+      "buildVersion": "1",
+      "versionDate": "2026-12-22T15:27:07Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+      "minOSVersion": "26.0",
+      "size": 8638961
+    },
+    {
+      "name": "TrollApps",
+      "bundleIdentifier": "org.resonance.store",
+      "developerName": "TheResonanceTeam",
+      "subtitle": "侧载工具 · GitHub 开源 ★659",
+      "localizedDescription": "App Store alternative for TrollStore\n\n开源项目：https://github.com/TheResonanceTeam/TrollApps（★659）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons/org.resonance.store.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3",
+          "buildVersion": "1",
+          "date": "2024-08-27T19:36:35Z",
+          "downloadURL": "https://github.com/TheResonanceTeam/TrollApps/releases/download/2.3/org.resonance.store_2.3_082724.ipa",
+          "size": 5549018,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "2.3",
+      "buildVersion": "1",
+      "versionDate": "2024-08-27T19:36:35Z",
+      "downloadURL": "https://github.com/TheResonanceTeam/TrollApps/releases/download/2.3/org.resonance.store_2.3_082724.ipa",
+      "minOSVersion": "14.0",
+      "size": 5549018
     }
   ]
 }
