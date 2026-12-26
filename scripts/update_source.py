@@ -49,7 +49,7 @@ SOURCE_PATH = os.path.join(ROOT, "source.json")
 REGISTRY_PATH = os.path.join(ROOT, "data", "registry.json")
 ICONS_DIR = os.path.join(ROOT, "icons")
 ICON_BASE_URL = (
-    "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons"
+    "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons"
 )
 
 SOURCE_NAME = "精选 IPA 源"
@@ -119,7 +119,7 @@ CATEGORY_KEYWORDS = [
     ("games", "游戏", ("game", "emulator", "retro")),
 ]
 
-USER_AGENT = "yingxia-altstore-source/2.0 (+https://github.com/LUAN-ops/yingxia-altstore-source)"
+USER_AGENT = "yingxia-altstore-source/2.0 (+https://github.com/LUAN-ops/curated-ipa-source)"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 
 
