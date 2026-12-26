@@ -371,6 +371,8 @@ def update_yingxia(source):
     if app is None:
         app = new_yingxia_app()
         source["apps"].insert(0, app)
+    app.setdefault("category", "entertainment")
+    app["subtitle"] = "视频娱乐 · 映匣 iOS 版官方直链自动更新"
     versions = app.setdefault("versions", [])
     if not versions:
         for release in releases[:SEED_VERSIONS]:
@@ -524,8 +526,8 @@ def candidate_repos(registry, known_bundles):
             continue
         yield repo
     day = datetime.now(timezone.utc).timetuple().tm_yday
-    queries = [CATEGORY_QUERIES[0]] + [
-        CATEGORY_QUERIES[(day + i) % len(CATEGORY_QUERIES)] for i in range(3)
+    queries = [
+        CATEGORY_QUERIES[(day + i) % len(CATEGORY_QUERIES)] for i in range(4)
     ]
     yielded = set()
     for _category, _label, query in queries:
