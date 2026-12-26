@@ -25,18 +25,20 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Generate / update source.json
+      - name: Update Yingxia, check added apps, discover up to 5 new IPA apps
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_source.py
 
       - name: Commit and push if changed
         run: |
-          if git diff --quiet -- source.json; then
-            echo "source.json unchanged, nothing to commit."
+          git add source.json data icons 2>/dev/null || git add source.json
+          if git diff --cached --quiet; then
+            echo "nothing changed, nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          VERSION="$(python3 -c "import json; print(json.load(open('source.json'))['apps'][0]['versions'][0]['version'])")"
-          git add source.json
-          git commit -m "Update Yingxia source to ${VERSION}"
+          APPS="$(python3 -c "import json; print(len(json.load(open('source.json'))['apps']))")"
+          git commit -m "Update source (${APPS} apps)"
           git push
