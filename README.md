@@ -10,7 +10,7 @@ AltStore / SideStore 软件源，由 GitHub Actions 定时自动维护。
 在 AltStore / SideStore 中添加源，填入：
 
 ```
-https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/source.json
+https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/source.json
 ```
 
 ## 收录规则
