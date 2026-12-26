@@ -10,6 +10,15 @@
       "localizedDescription": "映匣（Yingxia）iOS 版 AltStore / SideStore 软件源。版本信息来自官方 releases.json，IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。",
       "versions": [
         {
+          "version": "1.8.66",
+          "buildVersion": "105",
+          "date": "2026-12-26T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.66/Yingxia-1.8.66-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Mac 设置分类显示；看视频；小说和漫画；音乐、播客和电台；源、服务器与直播；用户与隐私；Apple TV；修复",
+          "size": 272398401
+        },
+        {
           "version": "1.8.65",
           "buildVersion": "104",
           "date": "2026-12-24T00:00:00Z",
@@ -100,12 +109,12 @@
           "size": 248719673
         }
       ],
-      "version": "1.8.65",
-      "buildVersion": "104",
-      "versionDate": "2026-12-24T00:00:00Z",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.65/Yingxia-1.8.65-ios.ipa",
+      "version": "1.8.66",
+      "buildVersion": "105",
+      "versionDate": "2026-12-26T00:00:00Z",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.66/Yingxia-1.8.66-ios.ipa",
       "minOSVersion": "17.0",
-      "size": 262319751
+      "size": 272398401
     }
   ]
 }
