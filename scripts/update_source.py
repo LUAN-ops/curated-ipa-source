@@ -52,7 +52,17 @@ ICON_BASE_URL = (
     "https://raw.githubusercontent.com/LUAN-ops/yingxia-altstore-source/main/icons"
 )
 
-SOURCE_NAME = "精选 IPA · 自动源"
+SOURCE_NAME = "精选 IPA 源"
+SOURCE_SUBTITLE = "每天精选各分类一个高星开源应用 IPA"
+SOURCE_DESCRIPTION = (
+    "每天精选各分类一个高星开源应用 IPA，自动校验后分类收录。"
+    "覆盖侧载工具、音乐、视频娱乐、阅读、社交、摄影、开发工具、游戏等分类；"
+    "只收录 GitHub 上星星较多、近期仍在维护、且提供现成 IPA 的开源项目。"
+    "每个应用加入前都会核实下载地址与 IPA 内的真实包名、版本号和最低 iOS 版本，"
+    "校验不通过的不收录、不凑数。已收录应用每天自动检查新版，刷新源即可看到更新。"
+    "本源不托管、不转存安装包，下载直连各项目官方发布地址；"
+    "签名由你自己的侧载工具处理，侧载前请自行确认来源可信。"
+)
 SOURCE_IDENTIFIER = "com.luan-ops.yingxia.source"
 
 # --- Yingxia ---------------------------------------------------------------
@@ -65,8 +75,8 @@ YINGXIA_MIN_OS = "17.0"
 SEED_VERSIONS = 10
 
 # --- GitHub discovery --------------------------------------------------------
-MAX_NEW_PER_DAY = 5
-MAX_CANDIDATES_CHECKED = 40
+MAX_NEW_PER_CATEGORY = 1  # one new app per category per day
+MAX_CANDIDATES_PER_CATEGORY = 15
 MIN_STARS = 200
 MAX_IPA_BYTES = 600 * 1024 * 1024
 MAX_PUSH_AGE_DAYS = 730
@@ -80,19 +90,17 @@ SEED_REPOS = [
     "claration/feather",
 ]
 
-# (category, chinese label, search query). Queries rotate daily so
-# different areas get covered over time; seeds + sideloading run daily.
+# (category, chinese label, [search queries]). Every day at most ONE new
+# app is added per category, so no single type can fill the source.
 CATEGORY_QUERIES = [
-    ("utilities", "侧载工具", "ios sideload stars:>200"),
-    ("music", "音乐", "ios music player stars:>300"),
-    ("entertainment", "视频娱乐", "ios video player stars:>300"),
-    ("lifestyle", "阅读", "ios reader epub stars:>200"),
-    ("utilities", "实用工具", "topic:ios topic:ipa stars:>200"),
-    ("social", "社交", "ios chat client stars:>300"),
-    ("photo-video", "摄影", "ios camera photo stars:>300"),
-    ("developer", "开发工具", "ios developer tool stars:>300"),
-    ("entertainment", "娱乐", "topic:altstore stars:>100"),
-    ("utilities", "实用工具", "ios file manager stars:>200"),
+    ("utilities", "侧载工具", ["ios sideload stars:>200", "topic:altstore stars:>100", "ios ipa signer stars:>200"]),
+    ("music", "音乐", ["ios music player stars:>300", "ios podcast player stars:>200", "topic:ios music stars:>300"]),
+    ("entertainment", "视频娱乐", ["ios video player stars:>300", "ios anime stars:>200", "topic:ios video stars:>300"]),
+    ("lifestyle", "阅读", ["ios reader epub stars:>200", "ios manga reader stars:>200", "ios book reader stars:>200"]),
+    ("social", "社交", ["ios chat client stars:>300", "topic:ios social stars:>300"]),
+    ("photo-video", "摄影", ["ios camera photo stars:>300", "ios photo editor stars:>300"]),
+    ("developer", "开发工具", ["ios developer tool stars:>300", "ios terminal ssh stars:>200"]),
+    ("games", "游戏", ["ios emulator stars:>300", "topic:ios game stars:>300"]),
 ]
 
 CATEGORY_KEYWORDS = [
@@ -346,10 +354,11 @@ def new_yingxia_app():
         "name": "映匣",
         "bundleIdentifier": YINGXIA_BUNDLE_ID,
         "developerName": "Yingxia",
-        "subtitle": "视频娱乐 · 映匣 iOS 版官方直链自动更新",
+        "subtitle": "视频娱乐 · 官方直链自动更新",
         "localizedDescription": (
-            "映匣（Yingxia）iOS 版。版本信息来自官方 releases.json，"
-            "IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。"
+            "视频娱乐应用 iOS 版，排在视频分类第一位。"
+            "版本信息来自官方发布元数据，IPA 由官方服务器直连下载，"
+            "本源不托管、不转存任何安装包。"
         ),
         "category": "entertainment",
         "versions": [],
@@ -372,7 +381,7 @@ def update_yingxia(source):
         app = new_yingxia_app()
         source["apps"].insert(0, app)
     app.setdefault("category", "entertainment")
-    app["subtitle"] = "视频娱乐 · 映匣 iOS 版官方直链自动更新"
+    app["subtitle"] = "视频娱乐 · 官方直链自动更新"
     versions = app.setdefault("versions", [])
     if not versions:
         for release in releases[:SEED_VERSIONS]:
@@ -425,8 +434,9 @@ def categorise(repo):
     return "utilities", "实用工具"
 
 
-def build_github_app(repo, release, asset, info):
-    category, label = categorise(repo)
+def build_github_app(repo, release, asset, info, category=None, label=None):
+    if category is None:
+        category, label = categorise(repo)
     owner = repo["owner"]["login"]
     name = info.get("display_name") or repo["name"]
     description = (repo.get("description") or "").strip()
@@ -507,8 +517,7 @@ def update_github_apps(source, registry):
         print(f"updated {app['name']} ({repo_name}) to {info['version']}")
 
 
-def candidate_repos(registry, known_bundles):
-    """Yield repo dicts to verify: seeds first, then rotating searches."""
+def seen_repos(registry):
     cutoff = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%d")
     seen = set(registry.get("seen_repos", [])) | {
         name
@@ -516,21 +525,22 @@ def candidate_repos(registry, known_bundles):
         if rec.get("date", "") >= cutoff
     }
     seen |= {r["repo"] for r in registry.get("apps", {}).values()}
-    for full_name in SEED_REPOS:
-        if full_name in seen:
-            continue
-        try:
-            repo = github_api(f"/repos/{full_name}")
-        except urllib.error.HTTPError as exc:
-            print(f"warning: seed {full_name} HTTP {exc.code}", file=sys.stderr)
-            continue
-        yield repo
-    day = datetime.now(timezone.utc).timetuple().tm_yday
-    queries = [
-        CATEGORY_QUERIES[(day + i) % len(CATEGORY_QUERIES)] for i in range(4)
-    ]
+    return seen
+
+
+def category_candidates(registry, category, queries):
+    """Yield candidate repos for one category: seeds (utilities) + searches."""
+    seen = seen_repos(registry)
+    if category == "utilities":
+        for full_name in SEED_REPOS:
+            if full_name in seen:
+                continue
+            try:
+                yield github_api(f"/repos/{full_name}")
+            except urllib.error.HTTPError as exc:
+                print(f"warning: seed {full_name} HTTP {exc.code}", file=sys.stderr)
     yielded = set()
-    for _category, _label, query in queries:
+    for query in queries:
         q = urllib.parse.quote(query)
         try:
             result = github_api(
@@ -565,66 +575,71 @@ def repo_passes_basic_checks(repo):
 
 
 def discover_new_apps(source, registry):
+    """Add at most one verified new app per category."""
     known_bundles = {a.get("bundleIdentifier") for a in source["apps"]}
-    added = 0
-    checked = 0
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    for repo in candidate_repos(registry, known_bundles):
-        if added >= MAX_NEW_PER_DAY or checked >= MAX_CANDIDATES_CHECKED:
-            break
-        full_name = repo["full_name"]
-        if full_name in {r["repo"] for r in registry.get("apps", {}).values()}:
-            continue
-        if full_name in registry.get("rejected", {}):
-            continue
-        checked += 1
-        reason = repo_passes_basic_checks(repo)
-        release = asset = info = None
-        if reason is None:
-            try:
-                release, asset = latest_ipa_asset(full_name)
-            except urllib.error.HTTPError as exc:
-                print(
-                    f"warning: discovery rate-limited at {full_name} "
-                    f"(HTTP {exc.code}), stopping discovery",
-                    file=sys.stderr,
-                )
+    total_added = 0
+    for category, label, queries in CATEGORY_QUERIES:
+        added = 0
+        checked = 0
+        for repo in category_candidates(registry, category, queries):
+            if added >= MAX_NEW_PER_CATEGORY or checked >= MAX_CANDIDATES_PER_CATEGORY:
                 break
-            if not asset:
-                reason = "no .ipa asset in latest release"
-            elif not asset.get("size") or asset["size"] > MAX_IPA_BYTES:
-                reason = "ipa size missing or too large"
-            else:
-                info = inspect_ipa(asset["browser_download_url"], asset["size"])
-                if not info:
-                    reason = "ipa Info.plist verification failed"
-                elif info["bundle_id"] in known_bundles:
-                    reason = "duplicate bundleIdentifier"
-        if reason is not None:
-            registry.setdefault("rejected", {})[full_name] = {
-                "reason": reason,
-                "date": today,
+            full_name = repo["full_name"]
+            if full_name in {r["repo"] for r in registry.get("apps", {}).values()}:
+                continue
+            if full_name in registry.get("rejected", {}):
+                continue
+            checked += 1
+            reason = repo_passes_basic_checks(repo)
+            release = asset = info = None
+            if reason is None:
+                try:
+                    release, asset = latest_ipa_asset(full_name)
+                except urllib.error.HTTPError as exc:
+                    print(
+                        f"warning: discovery rate-limited at {full_name} "
+                        f"(HTTP {exc.code}), stopping discovery",
+                        file=sys.stderr,
+                    )
+                    return total_added
+                if not asset:
+                    reason = "no .ipa asset in latest release"
+                elif not asset.get("size") or asset["size"] > MAX_IPA_BYTES:
+                    reason = "ipa size missing or too large"
+                else:
+                    info = inspect_ipa(asset["browser_download_url"], asset["size"])
+                    if not info:
+                        reason = "ipa Info.plist verification failed"
+                    elif info["bundle_id"] in known_bundles:
+                        reason = "duplicate bundleIdentifier"
+            if reason is not None:
+                registry.setdefault("rejected", {})[full_name] = {
+                    "reason": reason,
+                    "date": today,
+                }
+                print(f"skip [{label}] {full_name}: {reason}")
+                continue
+            app = build_github_app(repo, release, asset, info, category, label)
+            icon_url = save_icon(info["bundle_id"], info.get("icon_png"))
+            if icon_url:
+                app["iconURL"] = icon_url
+            source["apps"].append(app)
+            known_bundles.add(info["bundle_id"])
+            registry.setdefault("apps", {})[info["bundle_id"]] = {
+                "repo": full_name,
+                "category": category,
+                "added": today,
             }
-            print(f"skip {full_name}: {reason}")
-            continue
-        app = build_github_app(repo, release, asset, info)
-        icon_url = save_icon(info["bundle_id"], info.get("icon_png"))
-        if icon_url:
-            app["iconURL"] = icon_url
-        source["apps"].append(app)
-        known_bundles.add(info["bundle_id"])
-        registry.setdefault("apps", {})[info["bundle_id"]] = {
-            "repo": full_name,
-            "category": app["category"],
-            "added": today,
-        }
-        added += 1
-        print(
-            f"added {app['name']} ({full_name}, ★{repo.get('stargazers_count', 0)}, "
-            f"{app['category']}) {info['version']}"
-        )
-    print(f"discovery: checked {checked}, added {added}")
-    return added
+            added += 1
+            total_added += 1
+            print(
+                f"added [{label}] {app['name']} ({full_name}, "
+                f"★{repo.get('stargazers_count', 0)}) {info['version']}"
+            )
+        print(f"category {label}: checked {checked}, added {added}")
+    print(f"discovery total added: {total_added}")
+    return total_added
 
 
 def main():
@@ -634,6 +649,8 @@ def main():
     )
     source["name"] = SOURCE_NAME
     source["identifier"] = SOURCE_IDENTIFIER
+    source["subtitle"] = SOURCE_SUBTITLE
+    source["description"] = SOURCE_DESCRIPTION
     source.setdefault("apps", [])
     registry = load_json(REGISTRY_PATH, {"apps": {}, "rejected": {}, "seen_repos": []})
 
