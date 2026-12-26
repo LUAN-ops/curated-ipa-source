@@ -680,6 +680,10 @@ def main():
     tail.sort(key=lambda a: (a.get("category", ""), a.get("name", "").lower()))
     source["apps"] = head + tail
     for app in source["apps"]:
+        if app.get("iconURL"):
+            app["iconURL"] = app["iconURL"].replace(
+                "LUAN-ops/yingxia-altstore-source", "LUAN-ops/curated-ipa-source"
+            )
         sync_flat_fields(app)
 
     save_json(SOURCE_PATH, source)
