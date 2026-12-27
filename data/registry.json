@@ -54,6 +54,36 @@
       "repo": "ish-app/ish",
       "category": "games",
       "added": "2026-12-26"
+    },
+    "com.mirazbakis.altload": {
+      "repo": "mirazbakis/AltLoad",
+      "category": "utilities",
+      "added": "2026-12-27"
+    },
+    "sb.moe.kumone-ios": {
+      "repo": "missuo/kumone",
+      "category": "music",
+      "added": "2026-12-27"
+    },
+    "stream.yattee.app": {
+      "repo": "yattee/yattee",
+      "category": "entertainment",
+      "added": "2026-12-27"
+    },
+    "com.readaware.app": {
+      "repo": "ahpxex/read-aware",
+      "category": "lifestyle",
+      "added": "2026-12-27"
+    },
+    "app.cogwheel.conduit": {
+      "repo": "cogwheel0/conduit",
+      "category": "social",
+      "added": "2026-12-27"
+    },
+    "org.ppsspp.ppsspp": {
+      "repo": "hrydgard/ppsspp",
+      "category": "games",
+      "added": "2026-12-27"
     }
   },
   "rejected": {
@@ -256,6 +286,102 @@
     "akemin-dayo/simject": {
       "reason": "no .ipa asset in latest release",
       "date": "2026-12-26"
+    },
+    "Aufree/ESTMusicPlayer": {
+      "reason": "not pushed recently",
+      "date": "2026-12-27"
+    },
+    "iampawan/Flutter-Music-Player": {
+      "reason": "not pushed recently",
+      "date": "2026-12-27"
+    },
+    "cosmictaserdev-creator/Convx": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "readium/swift-toolkit": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "reeden-org/reeden-app": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "ChatSecure/ChatSecure-iOS": {
+      "reason": "not pushed recently",
+      "date": "2026-12-27"
+    },
+    "noahrojas/corel-particleshop": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "JimmyDaddy/react-native-image-marker": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "3tinkers/TKImageView": {
+      "reason": "not pushed recently",
+      "date": "2026-12-27"
+    },
+    "ios-dev-tools/awesome-ios-dev-tools": {
+      "reason": "not pushed recently",
+      "date": "2026-12-27"
+    },
+    "cirosantilli/china-dictatroship-7": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020": {
+      "reason": "not pushed recently",
+      "date": "2026-12-27"
+    },
+    "electerm/electerm": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "localtonet/elio": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "ZingerLittleBee/Heeler": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "awizemann/scarf": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "isontheline/pro.webssh.net": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "JiangNanGenius/floe-agent": {
+      "reason": "ipa size missing or too large",
+      "date": "2026-12-27"
+    },
+    "h3nock/remux": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "rssh-org/rssh": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "farlume/termish": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "gwitko/Conduit": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "vivy-company/vvterm": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
+    },
+    "robzilla1738/harness-terminal": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-27"
     }
   },
   "seen_repos": []
