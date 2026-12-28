@@ -84,6 +84,36 @@
       "repo": "hrydgard/ppsspp",
       "category": "games",
       "added": "2026-12-27"
+    },
+    "Lolendor.LBox": {
+      "repo": "Lolendor/LBox",
+      "category": "utilities",
+      "added": "2026-12-28"
+    },
+    "rhine.music.database": {
+      "repo": "Rhine-Music-Database/Rhine-Music-Database",
+      "category": "music",
+      "added": "2026-12-28"
+    },
+    "com.epiboly.legado": {
+      "repo": "Aminark/legado-ios",
+      "category": "lifestyle",
+      "added": "2026-12-28"
+    },
+    "com.lhht.aiAssistant": {
+      "repo": "TOM88812/xiaozhi-android-client",
+      "category": "social",
+      "added": "2026-12-28"
+    },
+    "app.davish.mobile": {
+      "repo": "2hjaito/davish",
+      "category": "developer",
+      "added": "2026-12-28"
+    },
+    "com.rileytestut.Delta": {
+      "repo": "rileytestut/Delta",
+      "category": "games",
+      "added": "2026-12-28"
     }
   },
   "rejected": {
@@ -382,6 +412,110 @@
     "robzilla1738/harness-terminal": {
       "reason": "no .ipa asset in latest release",
       "date": "2026-12-27"
+    },
+    "second-light/Sidelight": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "SideloadlyiOS/Sideloadly-Download": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "SEAbdulbasit/MusicApp-KMP": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "ApplikeySolutions/PandoraPlayer": {
+      "reason": "not pushed recently",
+      "date": "2026-12-28"
+    },
+    "avdept/JellyBoxPlayer": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "florent37/Flutter-AssetsAudioPlayer": {
+      "reason": "archived or fork",
+      "date": "2026-12-28"
+    },
+    "sahin/mobileplayer-ios": {
+      "reason": "not pushed recently",
+      "date": "2026-12-28"
+    },
+    "0xced/XCDYouTubeKit": {
+      "reason": "not pushed recently",
+      "date": "2026-12-28"
+    },
+    "changsanjiang/SJVideoPlayer": {
+      "reason": "not pushed recently",
+      "date": "2026-12-28"
+    },
+    "hanton/Fisheye": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "BrikerMan/BMPlayer": {
+      "reason": "not pushed recently",
+      "date": "2026-12-28"
+    },
+    "media-kit/media-kit": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "befovy/fijkplayer": {
+      "reason": "not pushed recently",
+      "date": "2026-12-28"
+    },
+    "kingslay/KSPlayer": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "youtube/youtube-ios-player-helper": {
+      "reason": "archived or fork",
+      "date": "2026-12-28"
+    },
+    "jhomlala/betterplayer": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "SvenTiigi/YouTubePlayerKit": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "gilesvangruisen/Swift-YouTube-Player": {
+      "reason": "not pushed recently",
+      "date": "2026-12-28"
+    },
+    "josejuanqm/VersaPlayer": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "sarbagyastha/youtube_player_flutter": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "ashqal/MD360Player4iOS": {
+      "reason": "not pushed recently",
+      "date": "2026-12-28"
+    },
+    "mobile-next/mobile-mcp": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "droidrun/mobilerun": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "ly05010419/MacNativeGames": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-28"
+    },
+    "Wind4/vlmcsd": {
+      "reason": "archived or fork",
+      "date": "2026-12-28"
+    },
+    "Provenance-Emu/Provenance": {
+      "reason": "ipa size missing or too large",
+      "date": "2026-12-28"
     }
   },
   "seen_repos": []
