@@ -114,6 +114,31 @@
       "repo": "rileytestut/Delta",
       "category": "games",
       "added": "2026-12-28"
+    },
+    "com.ry0.ryP0": {
+      "repo": "Sami-Wali/ryP0",
+      "category": "utilities",
+      "added": "2026-12-29"
+    },
+    "app.mixmusic.desktop": {
+      "repo": "fzn0x/mixmusic",
+      "category": "music",
+      "added": "2026-12-29"
+    },
+    "com.example.oneanime": {
+      "repo": "Predidit/oneAnime",
+      "category": "entertainment",
+      "added": "2026-12-29"
+    },
+    "com.lumina.ereader": {
+      "repo": "MilkFeng/lumina",
+      "category": "lifestyle",
+      "added": "2026-12-29"
+    },
+    "com.husk.app": {
+      "repo": "Leviidev/Husk",
+      "category": "games",
+      "added": "2026-12-29"
     }
   },
   "rejected": {
@@ -516,6 +541,146 @@
     "Provenance-Emu/Provenance": {
       "reason": "ipa size missing or too large",
       "date": "2026-12-28"
+    },
+    "SignTools/SignTools-CI": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "Ann4227/ampl": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "xxxAIRINxxx/MusicPlayerTransition": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "AfalpHy/sylvakru": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "pure-music/PureMusic": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "koel/player": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "casatwy/CTVideoPlayerView": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "piemonte/PBJVideoPlayer": {
+      "reason": "archived or fork",
+      "date": "2026-12-29"
+    },
+    "fer0n/Unwatched": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "easyui/EZPlayer": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "VeinGuo/VGPlayer": {
+      "reason": "archived or fork",
+      "date": "2026-12-29"
+    },
+    "FoksWang/FWPlayer": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "YasKuraishi/YKMediaPlayerKit": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "KhubaibKhan4/MediaPlayer-KMP": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "nothot/DUAReader": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "wieslawsoltes/ChatGPT": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "tommyxchow/frosty": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "RocketChat/Rocket.Chat.iOS": {
+      "reason": "archived or fork",
+      "date": "2026-12-29"
+    },
+    "cloverstudio/Spika": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "apiko-dev/GitterMobile": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "niochat/nio": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "LodyAI/lody-ios": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "oriveo/oriveo": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "HemulGM/ChatGPT": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "Ichigo3766/Open-Relay": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "react-native-share/react-native-share": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "JideGuru/FlutterSocialAppUIKit": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "CharlyKeleb/SocialMedia-App": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "Paphus/BotLibre": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "AnderGoig/SwiftInstagram": {
+      "reason": "archived or fork",
+      "date": "2026-12-29"
+    },
+    "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "panbinibn/OpenPacketFix_": {
+      "reason": "not pushed recently",
+      "date": "2026-12-29"
+    },
+    "zhkl0228/unidbg": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "touchHLE/touchHLE": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-29"
+    },
+    "imxieyi/Kernarium": {
+      "reason": "ipa size missing or too large",
+      "date": "2026-12-29"
     }
   },
   "seen_repos": []

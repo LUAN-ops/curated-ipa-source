@@ -10,6 +10,15 @@
       "localizedDescription": "映匣（Yingxia）iOS 版 AltStore / SideStore 软件源。版本信息来自官方 releases.json，IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。",
       "versions": [
         {
+          "version": "1.8.69",
+          "buildVersion": "108",
+          "date": "2026-12-29T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.69/Yingxia-1.8.69-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "按声音自动跳过片头片尾；让你的 AI 助手操控映匣；弹幕也能发到哔哩哔哩；漫画与小说；Trakt 观看记录；网盘文件也能投屏；Apple TV 遥控器；修复",
+          "size": 276145291
+        },
+        {
           "version": "1.8.68",
           "buildVersion": "107",
           "date": "2026-12-28T00:00:00Z",
@@ -89,23 +98,14 @@
           "minOSVersion": "17.0",
           "localizedDescription": "“音乐”里可以听播客了；歌单：调整顺序、分享，还有映匣热播；相似歌曲、伴奏版和播放顺序；歌词有了 Apple Music 式动效；iPhone 和 iPad 播放器更简洁；漫画和小说；点播源滑动流畅，登录信息随 iCloud 同步；发现：新增 Prime Video 和迪士尼，加载失败会自动重试；播放修复；储存空间、消息和助手",
           "size": 251686438
-        },
-        {
-          "version": "1.8.57",
-          "buildVersion": "96",
-          "date": "2026-12-19T00:00:00Z",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.57/Yingxia-1.8.57-ios.ipa",
-          "minOSVersion": "17.0",
-          "localizedDescription": "订阅再多，点播源页面也不卡死；选“仿真”翻页也能打开小说了；直播断线会自动重连，不再卡死；Apple TV：左右键切换歌曲；播放器：提示条、视频标签和长按加速；在右上角编辑“现在观看”和标签栏；漫画源能通过 Cloudflare 验证；搜索和换源；清理缓存能腾出更多空间；音乐修复；其他修复",
-          "size": 250325534
         }
       ],
-      "version": "1.8.68",
-      "buildVersion": "107",
-      "versionDate": "2026-12-28T00:00:00Z",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.68/Yingxia-1.8.68-ios.ipa",
+      "version": "1.8.69",
+      "buildVersion": "108",
+      "versionDate": "2026-12-29T00:00:00Z",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.69/Yingxia-1.8.69-ios.ipa",
       "minOSVersion": "17.0",
-      "size": 275414072,
+      "size": 276145291,
       "category": "entertainment"
     },
     {
@@ -118,6 +118,14 @@
       "category": "developer",
       "versions": [
         {
+          "version": "1.20.0",
+          "buildVersion": "1",
+          "date": "2026-12-29T04:14:02Z",
+          "downloadURL": "https://github.com/2hjaito/davish/releases/download/v1.20.0/Davish-v1.20.0-ios-unsigned.ipa",
+          "minOSVersion": "16.0",
+          "size": 12029983
+        },
+        {
           "version": "1.19.1",
           "buildVersion": "1",
           "date": "2026-12-28T06:15:30Z",
@@ -126,12 +134,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.19.1",
+      "version": "1.20.0",
       "buildVersion": "1",
-      "versionDate": "2026-12-28T06:15:30Z",
-      "downloadURL": "https://github.com/2hjaito/davish/releases/download/v1.19.1/Davish-v1.19.1-ios-unsigned.ipa",
+      "versionDate": "2026-12-29T04:14:02Z",
+      "downloadURL": "https://github.com/2hjaito/davish/releases/download/v1.20.0/Davish-v1.20.0-ios-unsigned.ipa",
       "minOSVersion": "16.0",
-      "size": 11751494
+      "size": 12029983
     },
     {
       "name": "iSH",
@@ -184,6 +192,31 @@
       "size": 48615556
     },
     {
+      "name": "Oneanime",
+      "bundleIdentifier": "com.example.oneanime",
+      "developerName": "Predidit",
+      "subtitle": "视频娱乐 · GitHub 开源 ★2171",
+      "localizedDescription": "一款简洁清爽无广告的看番软件。 一款带弹幕的 anime1 第三方客户端，界面符合 Material You 规范。\n\n开源项目：https://github.com/Predidit/oneAnime（★2171）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.example.oneanime.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.7",
+          "buildVersion": "10407",
+          "date": "2026-08-27T10:29:42Z",
+          "downloadURL": "https://github.com/Predidit/oneAnime/releases/download/1.4.7/oneAnime_ios_1.4.7_no_sign.ipa",
+          "size": 23888609,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.4.7",
+      "buildVersion": "10407",
+      "versionDate": "2026-08-27T10:29:42Z",
+      "downloadURL": "https://github.com/Predidit/oneAnime/releases/download/1.4.7/oneAnime_ios_1.4.7_no_sign.ipa",
+      "minOSVersion": "15.0",
+      "size": 23888609
+    },
+    {
       "name": "Yattee",
       "bundleIdentifier": "stream.yattee.app",
       "developerName": "yattee",
@@ -234,6 +267,31 @@
       "size": 87734964
     },
     {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "subtitle": "游戏 · GitHub 开源 ★3919",
+      "localizedDescription": "Run Android on iOS. Natively or Emulated.\n\n开源项目：https://github.com/Leviidev/Husk（★3919）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.husk.app.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.5.1",
+          "buildVersion": "151",
+          "date": "2026-12-27T22:20:24Z",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "size": 316418382,
+          "minOSVersion": "15.5"
+        }
+      ],
+      "version": "3.5.1",
+      "buildVersion": "151",
+      "versionDate": "2026-12-27T22:20:24Z",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+      "minOSVersion": "15.5",
+      "size": 316418382
+    },
+    {
       "name": "PPSSPP",
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "developerName": "hrydgard",
@@ -282,6 +340,31 @@
       "downloadURL": "https://github.com/hajisensai/Fushi/releases/download/v3.4.2/fushi-3.4.2-ios.ipa",
       "minOSVersion": "15.1",
       "size": 104927362
+    },
+    {
+      "name": "Lumina",
+      "bundleIdentifier": "com.lumina.ereader",
+      "developerName": "MilkFeng",
+      "subtitle": "阅读 · GitHub 开源 ★319",
+      "localizedDescription": "A lightweight, cross-platform EPUB reader built with Flutter, supporting iOS and Android systems.\n\n开源项目：https://github.com/MilkFeng/lumina（★319）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://github.com/MilkFeng.png?size=256",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "0.2.5",
+          "buildVersion": "2050999",
+          "date": "2026-09-23T18:36:05Z",
+          "downloadURL": "https://github.com/MilkFeng/lumina/releases/download/v0.2.5/lumina-v0.2.5-ios-store-unsigned.ipa",
+          "size": 12967973,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.2.5",
+      "buildVersion": "2050999",
+      "versionDate": "2026-09-23T18:36:05Z",
+      "downloadURL": "https://github.com/MilkFeng/lumina/releases/download/v0.2.5/lumina-v0.2.5-ios-store-unsigned.ipa",
+      "minOSVersion": "15.0",
+      "size": 12967973
     },
     {
       "name": "ReadAware",
@@ -357,6 +440,31 @@
       "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
       "minOSVersion": "16.0",
       "size": 4772249
+    },
+    {
+      "name": "MixMusic",
+      "bundleIdentifier": "app.mixmusic.desktop",
+      "developerName": "fzn0x",
+      "subtitle": "音乐 · GitHub 开源 ★559",
+      "localizedDescription": "Fast and native UI music player for YouTube Music and Spotify on Android, iOS, macOS, Windows and Linux with No-ads, MCP, Podcasts, Song Identifier, Navidrome/Jellyfin, Synced Karaoke Lyrics, 47 Languages Romanized Lyrics including Mandarin and Japanese, Full-screen and Floating Lyrics, Community Themes and Plugins Support. No TS Electron/Webview.\n\n开源项目：https://github.com/fzn0x/mixmusic（★559）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/app.mixmusic.desktop.png",
+      "category": "music",
+      "versions": [
+        {
+          "version": "0.5.16",
+          "buildVersion": "0.5.16",
+          "date": "2026-12-26T08:04:20Z",
+          "downloadURL": "https://github.com/fzn0x/mixmusic/releases/download/v0.5.16/mixmusic-0.5.16-ios.ipa",
+          "size": 35247694,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.5.16",
+      "buildVersion": "0.5.16",
+      "versionDate": "2026-12-26T08:04:20Z",
+      "downloadURL": "https://github.com/fzn0x/mixmusic/releases/download/v0.5.16/mixmusic-0.5.16-ios.ipa",
+      "minOSVersion": "17.0",
+      "size": 35247694
     },
     {
       "name": "RHINE MUSIC DATABASE",
@@ -633,6 +741,31 @@
       "size": 4707271
     },
     {
+      "name": "ryP0",
+      "bundleIdentifier": "com.ry0.ryP0",
+      "developerName": "Sami-Wali",
+      "subtitle": "侧载工具 · GitHub 开源 ★218",
+      "localizedDescription": "ryP0 is an AppStore for Sideloaders, featuring Open-Source iOS apps with automatic update tracking.\n\n开源项目：https://github.com/Sami-Wali/ryP0（★218）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://github.com/Sami-Wali.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.2",
+          "buildVersion": "1",
+          "date": "2026-11-12T18:39:43Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+          "size": 16554800,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "2.3.2",
+      "buildVersion": "1",
+      "versionDate": "2026-11-12T18:39:43Z",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+      "minOSVersion": "17.0",
+      "size": 16554800
+    },
+    {
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
       "developerName": "Mikasa-san",
@@ -641,6 +774,14 @@
       "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.hitori.samae.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "3.1",
+          "buildVersion": "8",
+          "date": "2026-12-29T06:55:45Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+          "minOSVersion": "26.0",
+          "size": 19092895
+        },
         {
           "version": "3.0.2",
           "buildVersion": "2",
@@ -658,12 +799,12 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.0.2",
-      "buildVersion": "2",
-      "versionDate": "2026-12-27T13:17:34Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+      "version": "3.1",
+      "buildVersion": "8",
+      "versionDate": "2026-12-29T06:55:45Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
       "minOSVersion": "26.0",
-      "size": 17634007
+      "size": 19092895
     },
     {
       "name": "TrollApps",
