@@ -139,6 +139,31 @@
       "repo": "Leviidev/Husk",
       "category": "games",
       "added": "2026-12-29"
+    },
+    "ryuk2.anoxclan.com": {
+      "repo": "faroukbmiled/RyukSign",
+      "category": "utilities",
+      "added": "2026-12-30"
+    },
+    "com.audionplayer.audion": {
+      "repo": "dupitydumb/Audion",
+      "category": "music",
+      "added": "2026-12-30"
+    },
+    "opensource.daisy": {
+      "repo": "niuhuan/daisy",
+      "category": "entertainment",
+      "added": "2026-12-30"
+    },
+    "com.mediumdev.scancore": {
+      "repo": "medium-gh/scancore",
+      "category": "lifestyle",
+      "added": "2026-12-30"
+    },
+    "com.henge.app": {
+      "repo": "Leviidev/Henge",
+      "category": "games",
+      "added": "2026-12-30"
     }
   },
   "rejected": {
@@ -681,6 +706,42 @@
     "imxieyi/Kernarium": {
       "reason": "ipa size missing or too large",
       "date": "2026-12-29"
+    },
+    "Manhhao/Hoshi-Reader": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-30"
+    },
+    "victorsoares96/epubjs-react-native": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-30"
+    },
+    "youniaogu/MangaReader": {
+      "reason": "archived or fork",
+      "date": "2026-12-30"
+    },
+    "Suwayomi/Tachidesk-Sorayomi": {
+      "reason": "archived or fork",
+      "date": "2026-12-30"
+    },
+    "lvwangbeta/Poplar": {
+      "reason": "not pushed recently",
+      "date": "2026-12-30"
+    },
+    "dshukertjr/spot": {
+      "reason": "not pushed recently",
+      "date": "2026-12-30"
+    },
+    "katariyanikhil/SaveIt": {
+      "reason": "not pushed recently",
+      "date": "2026-12-30"
+    },
+    "software-mansion/argent": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-30"
+    },
+    "okwasniewski/MiniSim": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-30"
     }
   },
   "seen_repos": []

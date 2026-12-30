@@ -10,6 +10,15 @@
       "localizedDescription": "映匣（Yingxia）iOS 版 AltStore / SideStore 软件源。版本信息来自官方 releases.json，IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。",
       "versions": [
         {
+          "version": "1.8.70",
+          "buildVersion": "109",
+          "date": "2026-12-30T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.70/Yingxia-1.8.70-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "一起看；自定义播放器布局；参与哔哩哔哩评论；连接 AI 助手无需账号；Mac 上更连贯；接着上次继续；小说与音乐；修复；Apple TV：修复发现页闪退",
+          "size": 277993485
+        },
+        {
           "version": "1.8.69",
           "buildVersion": "108",
           "date": "2026-12-29T00:00:00Z",
@@ -89,23 +98,14 @@
           "minOSVersion": "17.0",
           "localizedDescription": "漫画支持 Tachiyomi 和 Mihon 扩展；漫画详情页全新设计；漫画翻译会提前进行；漫画浏览、缓存和保存；全新的点播源概览；搜索范围、固定分组和媒体徽章；播放：画中画接着播、AV1 和多季；播客列表和你自己的音乐服务器；用 AI 语音朗读小说；Apple TV 及其他修复",
           "size": 255200387
-        },
-        {
-          "version": "1.8.58",
-          "buildVersion": "97",
-          "date": "2026-12-20T00:00:00Z",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
-          "minOSVersion": "17.0",
-          "localizedDescription": "“音乐”里可以听播客了；歌单：调整顺序、分享，还有映匣热播；相似歌曲、伴奏版和播放顺序；歌词有了 Apple Music 式动效；iPhone 和 iPad 播放器更简洁；漫画和小说；点播源滑动流畅，登录信息随 iCloud 同步；发现：新增 Prime Video 和迪士尼，加载失败会自动重试；播放修复；储存空间、消息和助手",
-          "size": 251686438
         }
       ],
-      "version": "1.8.69",
-      "buildVersion": "108",
-      "versionDate": "2026-12-29T00:00:00Z",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.69/Yingxia-1.8.69-ios.ipa",
+      "version": "1.8.70",
+      "buildVersion": "109",
+      "versionDate": "2026-12-30T00:00:00Z",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.70/Yingxia-1.8.70-ios.ipa",
       "minOSVersion": "17.0",
-      "size": 276145291,
+      "size": 277993485,
       "category": "entertainment"
     },
     {
@@ -176,6 +176,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "6.5.1",
+          "buildVersion": "6.5.199",
+          "date": "2026-12-30T00:22:07Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "minOSVersion": "16.0",
+          "size": 49913460
+        },
+        {
           "version": "6.4.1",
           "buildVersion": "6.4.199",
           "date": "2026-11-18T14:44:06Z",
@@ -184,12 +192,37 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "6.4.1",
-      "buildVersion": "6.4.199",
-      "versionDate": "2026-11-18T14:44:06Z",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+      "version": "6.5.1",
+      "buildVersion": "6.5.199",
+      "versionDate": "2026-12-30T00:22:07Z",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
       "minOSVersion": "16.0",
-      "size": 48615556
+      "size": 49913460
+    },
+    {
+      "name": "daisy",
+      "bundleIdentifier": "opensource.daisy",
+      "developerName": "niuhuan",
+      "subtitle": "视频娱乐 · GitHub 开源 ★1710",
+      "localizedDescription": "美观易用且无广告的漫画和轻小说客户端, 同时支持MacOS，Windows，Android，iOS。(动漫之家)\n\n开源项目：https://github.com/niuhuan/daisy（★1710）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/opensource.daisy.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.28",
+          "buildVersion": "1",
+          "date": "2025-05-17T13:08:53Z",
+          "downloadURL": "https://github.com/niuhuan/daisy/releases/download/v0.1.28/nosign.ipa",
+          "size": 21541440,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "0.1.28",
+      "buildVersion": "1",
+      "versionDate": "2025-05-17T13:08:53Z",
+      "downloadURL": "https://github.com/niuhuan/daisy/releases/download/v0.1.28/nosign.ipa",
+      "minOSVersion": "12.0",
+      "size": 21541440
     },
     {
       "name": "Oneanime",
@@ -265,6 +298,31 @@
       "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
       "minOSVersion": "14.0",
       "size": 87734964
+    },
+    {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "subtitle": "游戏 · GitHub 开源 ★3141",
+      "localizedDescription": "Emulate macOS on iOS and iPadOS\n\n开源项目：https://github.com/Leviidev/Henge（★3141）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.henge.app.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "101",
+          "date": "2026-11-10T23:53:38Z",
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "size": 9036911,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.3.0",
+      "buildVersion": "101",
+      "versionDate": "2026-11-10T23:53:38Z",
+      "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+      "minOSVersion": "17.0",
+      "size": 9036911
     },
     {
       "name": "Husk",
@@ -392,6 +450,31 @@
       "size": 18397705
     },
     {
+      "name": "SCANCORE",
+      "bundleIdentifier": "com.mediumdev.scancore",
+      "developerName": "medium-gh",
+      "subtitle": "阅读 · GitHub 开源 ★211",
+      "localizedDescription": "Open-source manga and light novel reader with an anime player for Android, Windows, macOS, Linux and iOS. Import Mihon backups, read offline and sync across devices.\n\n开源项目：https://github.com/medium-gh/scancore（★211）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.mediumdev.scancore.png",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "buildVersion": "4.5.0",
+          "date": "2026-12-30T02:31:11Z",
+          "downloadURL": "https://github.com/medium-gh/scancore/releases/download/v4.5.0/SCANCORE-4.5.0-ios-unsigned.ipa",
+          "size": 109165520,
+          "minOSVersion": "17"
+        }
+      ],
+      "version": "4.5.0",
+      "buildVersion": "4.5.0",
+      "versionDate": "2026-12-30T02:31:11Z",
+      "downloadURL": "https://github.com/medium-gh/scancore/releases/download/v4.5.0/SCANCORE-4.5.0-ios-unsigned.ipa",
+      "minOSVersion": "17",
+      "size": 109165520
+    },
+    {
       "name": "小浣熊阅读",
       "bundleIdentifier": "com.epiboly.legado",
       "developerName": "Aminark",
@@ -415,6 +498,31 @@
       "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.30/legado-ios-v0.1.30-build45-unsigned.ipa",
       "minOSVersion": "15.0",
       "size": 33691930
+    },
+    {
+      "name": "Audion",
+      "bundleIdentifier": "com.audionplayer.audion",
+      "developerName": "dupitydumb",
+      "subtitle": "音乐 · GitHub 开源 ★560",
+      "localizedDescription": "Lightweight open-source cross-platform music player for your local library, built with Rust. Synced lyrics, custom themes, and plugins on Windows, macOS, Linux, Android, iOS, and Smart TV.\n\n开源项目：https://github.com/dupitydumb/Audion（★560）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.audionplayer.audion.png",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.6.5",
+          "buildVersion": "1.6.5",
+          "date": "2026-12-26T16:31:19Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.5-6/Audion-1.6.5-6-ios-unsigned.ipa",
+          "size": 12768937,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.6.5",
+      "buildVersion": "1.6.5",
+      "versionDate": "2026-12-26T16:31:19Z",
+      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.5-6/Audion-1.6.5-6-ios-unsigned.ipa",
+      "minOSVersion": "14.0",
+      "size": 12768937
     },
     {
       "name": "Kumone",
@@ -476,6 +584,14 @@
       "category": "music",
       "versions": [
         {
+          "version": "2.3.25",
+          "buildVersion": "2.3.25",
+          "date": "2026-12-29T03:40:41Z",
+          "downloadURL": "https://github.com/Rhine-Music-Database/Rhine-Music-Database/releases/download/v2.3.25/RhineMusicDatabase-v2.3.25-ios-unsigned.ipa",
+          "minOSVersion": "18.0",
+          "size": 77276089
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "2.1.0",
           "date": "2026-12-12T17:12:50Z",
@@ -484,12 +600,12 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "2.1.0",
-      "buildVersion": "2.1.0",
-      "versionDate": "2026-12-12T17:12:50Z",
-      "downloadURL": "https://github.com/Rhine-Music-Database/Rhine-Music-Database/releases/download/v2.1.0/RhineMusicDatabase-v2.1.0-ios-unsigned.ipa",
+      "version": "2.3.25",
+      "buildVersion": "2.3.25",
+      "versionDate": "2026-12-29T03:40:41Z",
+      "downloadURL": "https://github.com/Rhine-Music-Database/Rhine-Music-Database/releases/download/v2.3.25/RhineMusicDatabase-v2.3.25-ios-unsigned.ipa",
       "minOSVersion": "18.0",
-      "size": 74310654
+      "size": 77276089
     },
     {
       "name": "Swift Radio",
@@ -617,6 +733,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.3.0",
+          "buildVersion": "32",
+          "date": "2026-12-29T18:24:22Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
+          "minOSVersion": "17.4",
+          "size": 25553481
+        },
+        {
           "version": "3.2.0",
           "buildVersion": "31",
           "date": "2026-12-27T11:54:49Z",
@@ -633,12 +757,12 @@
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.2.0",
-      "buildVersion": "31",
-      "versionDate": "2026-12-27T11:54:49Z",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa",
+      "version": "3.3.0",
+      "buildVersion": "32",
+      "versionDate": "2026-12-29T18:24:22Z",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
       "minOSVersion": "17.4",
-      "size": 20386337
+      "size": 25553481
     },
     {
       "name": "DLiPA",
@@ -750,6 +874,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.4",
+          "buildVersion": "1",
+          "date": "2026-12-29T21:49:53Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.4/ryP0-2.4.ipa",
+          "minOSVersion": "17.0",
+          "size": 16648722
+        },
+        {
           "version": "2.3.2",
           "buildVersion": "1",
           "date": "2026-11-12T18:39:43Z",
@@ -758,12 +890,37 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.3.2",
+      "version": "2.4",
       "buildVersion": "1",
-      "versionDate": "2026-11-12T18:39:43Z",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+      "versionDate": "2026-12-29T21:49:53Z",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.4/ryP0-2.4.ipa",
       "minOSVersion": "17.0",
-      "size": 16554800
+      "size": 16648722
+    },
+    {
+      "name": "RyukSign",
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "developerName": "faroukbmiled",
+      "subtitle": "侧载工具 · GitHub 开源 ★217",
+      "localizedDescription": "Feather but better\n\n开源项目：https://github.com/faroukbmiled/RyukSign（★217）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/ryuk2.anoxclan.com.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.8.0",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-24T22:45:37Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
+          "size": 55602180,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "4.8.0",
+      "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+      "versionDate": "2026-12-24T22:45:37Z",
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
+      "minOSVersion": "16.0",
+      "size": 55602180
     },
     {
       "name": "Samae",
@@ -774,6 +931,14 @@
       "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.hitori.samae.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "3.3",
+          "buildVersion": "17",
+          "date": "2026-12-29T16:38:53Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+          "minOSVersion": "26.0",
+          "size": 19581879
+        },
         {
           "version": "3.1",
           "buildVersion": "8",
@@ -799,12 +964,12 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1",
-      "buildVersion": "8",
-      "versionDate": "2026-12-29T06:55:45Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+      "version": "3.3",
+      "buildVersion": "17",
+      "versionDate": "2026-12-29T16:38:53Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
       "minOSVersion": "26.0",
-      "size": 19092895
+      "size": 19581879
     },
     {
       "name": "TrollApps",
