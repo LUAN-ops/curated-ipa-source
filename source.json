@@ -972,6 +972,25 @@
       "size": 19581879
     },
     {
+      "name": "Seal",
+      "bundleIdentifier": "com.mjorb.seal",
+      "developerName": "Seal",
+      "subtitle": "侧载工具",
+      "localizedDescription": "Seal iOS 版。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.mjorb.seal.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "6",
+          "date": "2026-12-30T18:59:00Z",
+          "downloadURL": "https://files.catbox.moe/qwlijn.ipa",
+          "minOSVersion": "17.4",
+          "size": 34116962
+        }
+      ]
+    },
+    {
       "name": "TrollApps",
       "bundleIdentifier": "org.resonance.store",
       "developerName": "TheResonanceTeam",
