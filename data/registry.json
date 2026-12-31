@@ -164,6 +164,26 @@
       "repo": "Leviidev/Henge",
       "category": "games",
       "added": "2026-12-30"
+    },
+    "com.liuliuya.PiliNative": {
+      "repo": "liuliuya2333/LiLite",
+      "category": "utilities",
+      "added": "2026-12-31"
+    },
+    "com.debpalash.opal.ios": {
+      "repo": "OpalPlayer/OpalPlayer",
+      "category": "music",
+      "added": "2026-12-31"
+    },
+    "com.ligg.animeflow": {
+      "repo": "openAnimeFlow/AnimeFlow",
+      "category": "entertainment",
+      "added": "2026-12-31"
+    },
+    "com.adriweb.firebird-emu": {
+      "repo": "nspire-emus/firebird",
+      "category": "games",
+      "added": "2026-12-31"
     }
   },
   "rejected": {
@@ -742,6 +762,94 @@
     "okwasniewski/MiniSim": {
       "reason": "no .ipa asset in latest release",
       "date": "2026-12-30"
+    },
+    "NRG-Wardog/sidestore-auto-refresh": {
+      "reason": "duplicate bundleIdentifier",
+      "date": "2026-12-31"
+    },
+    "pwnapplehat/iPASide": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "bebound/AltGallery": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "wesley666/LynMusic": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "yujinakayama/NAKPlaybackIndicatorView": {
+      "reason": "not pushed recently",
+      "date": "2026-12-31"
+    },
+    "sawyerf/Castafiore": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "johnlui/Swift-MMP": {
+      "reason": "not pushed recently",
+      "date": "2026-12-31"
+    },
+    "youstanzr/YouTag": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "amugofjava/anytime_podcast_player": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "rasmuslos/ShelfPlayer": {
+      "reason": "archived or fork",
+      "date": "2026-12-31"
+    },
+    "jsntjinjin/simplereader": {
+      "reason": "not pushed recently",
+      "date": "2026-12-31"
+    },
+    "kishikawakatsumi/BookReader": {
+      "reason": "not pushed recently",
+      "date": "2026-12-31"
+    },
+    "Noah37/zhuishushenqi": {
+      "reason": "not pushed recently",
+      "date": "2026-12-31"
+    },
+    "CHANG-JUI-LIN/Yuedu-reader": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "atomsprout/vphone-windows": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "tddworks/baguette": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "TrungNguyen1909/qemu-t8030": {
+      "reason": "archived or fork",
+      "date": "2026-12-31"
+    },
+    "lawnstarter/react-native-picker-select": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "migueldeicaza/SwiftTerm": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "lycorp-jp/sim-use": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "dungngminh/simutil": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2026-12-31"
+    },
+    "ipasimulator/ipasim": {
+      "reason": "not pushed recently",
+      "date": "2026-12-31"
     }
   },
   "seen_repos": []

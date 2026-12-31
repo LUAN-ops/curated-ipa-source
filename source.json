@@ -10,6 +10,15 @@
       "localizedDescription": "映匣（Yingxia）iOS 版 AltStore / SideStore 软件源。版本信息来自官方 releases.json，IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。",
       "versions": [
         {
+          "version": "1.8.71",
+          "buildVersion": "110",
+          "date": "2026-12-31T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.71/Yingxia-1.8.71-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "自己设计页面；一起看更好用；更快、更小；菜单栏显示正在播放；网盘顺序由你定；找片更方便；音乐与漫画；用遥控器换集；更多改进",
+          "size": 210099193
+        },
+        {
           "version": "1.8.70",
           "buildVersion": "109",
           "date": "2026-12-30T00:00:00Z",
@@ -89,23 +98,14 @@
           "minOSVersion": "17.0",
           "localizedDescription": "Apple TV 上的小说和漫画，重新设计；助手可以管理漫画、小说和音乐源；所有源按计划更新，并说明哪些失败；全新换源面板，作品可自定搜索；“现在观看”可加分类栏目，历史记录随你掌控；字幕优先级、隐藏极速线路，播放中直接选季；检测直播源，记住能播的线路；网盘漫画库与新章节角标；按网络设置音质、歌词模糊与播客新集提醒；小说：更易唤出菜单，阅读进度不再倒退；播放及其他修复",
           "size": 259463961
-        },
-        {
-          "version": "1.8.59",
-          "buildVersion": "98",
-          "date": "2026-12-21T00:00:00Z",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
-          "minOSVersion": "17.0",
-          "localizedDescription": "漫画支持 Tachiyomi 和 Mihon 扩展；漫画详情页全新设计；漫画翻译会提前进行；漫画浏览、缓存和保存；全新的点播源概览；搜索范围、固定分组和媒体徽章；播放：画中画接着播、AV1 和多季；播客列表和你自己的音乐服务器；用 AI 语音朗读小说；Apple TV 及其他修复",
-          "size": 255200387
         }
       ],
-      "version": "1.8.70",
-      "buildVersion": "109",
-      "versionDate": "2026-12-30T00:00:00Z",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.70/Yingxia-1.8.70-ios.ipa",
+      "version": "1.8.71",
+      "buildVersion": "110",
+      "versionDate": "2026-12-31T00:00:00Z",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.71/Yingxia-1.8.71-ios.ipa",
       "minOSVersion": "17.0",
-      "size": 277993485,
+      "size": 210099193,
       "category": "entertainment"
     },
     {
@@ -165,6 +165,31 @@
       "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
       "minOSVersion": "11.0",
       "size": 4232682
+    },
+    {
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.ligg.animeflow",
+      "developerName": "openAnimeFlow",
+      "subtitle": "视频娱乐 · GitHub 开源 ★932",
+      "localizedDescription": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验\n\n开源项目：https://github.com/openAnimeFlow/AnimeFlow（★932）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.ligg.animeflow.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.8.2",
+          "buildVersion": "2.8.2",
+          "date": "2026-12-27T14:50:43Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
+          "size": 40144782,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.8.2",
+      "buildVersion": "2.8.2",
+      "versionDate": "2026-12-27T14:50:43Z",
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
+      "minOSVersion": "15.0",
+      "size": 40144782
     },
     {
       "name": "Animeko",
@@ -298,6 +323,31 @@
       "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
       "minOSVersion": "14.0",
       "size": 87734964
+    },
+    {
+      "name": "Firebird Emu",
+      "bundleIdentifier": "com.adriweb.firebird-emu",
+      "developerName": "nspire-emus",
+      "subtitle": "游戏 · GitHub 开源 ★871",
+      "localizedDescription": "Multi-platform emulator of TI Nspire calculators\n\n开源项目：https://github.com/nspire-emus/firebird（★871）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.adriweb.firebird-emu.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.5",
+          "buildVersion": "1.5",
+          "date": "2023-03-16T19:13:57Z",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+          "size": 9953289,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "1.5",
+      "buildVersion": "1.5",
+      "versionDate": "2023-03-16T19:13:57Z",
+      "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+      "minOSVersion": "12.0",
+      "size": 9953289
     },
     {
       "name": "Henge",
@@ -434,6 +484,14 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.8.0",
+          "buildVersion": "0.8.0",
+          "date": "2026-12-30T21:35:58Z",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.8.0/ReadAware-ios-arm64.ipa",
+          "minOSVersion": "16.0",
+          "size": 18445541
+        },
+        {
           "version": "0.7.2",
           "buildVersion": "0.7.2",
           "date": "2026-12-25T13:10:59Z",
@@ -442,12 +500,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.7.2",
-      "buildVersion": "0.7.2",
-      "versionDate": "2026-12-25T13:10:59Z",
-      "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.2/ReadAware-ios-arm64.ipa",
+      "version": "0.8.0",
+      "buildVersion": "0.8.0",
+      "versionDate": "2026-12-30T21:35:58Z",
+      "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.8.0/ReadAware-ios-arm64.ipa",
       "minOSVersion": "16.0",
-      "size": 18397705
+      "size": 18445541
     },
     {
       "name": "SCANCORE",
@@ -559,6 +617,14 @@
       "category": "music",
       "versions": [
         {
+          "version": "0.5.17",
+          "buildVersion": "0.5.17",
+          "date": "2026-12-30T16:38:47Z",
+          "downloadURL": "https://github.com/fzn0x/mixmusic/releases/download/v0.5.17/mixmusic-0.5.17-ios.ipa",
+          "minOSVersion": "17.0",
+          "size": 36154546
+        },
+        {
           "version": "0.5.16",
           "buildVersion": "0.5.16",
           "date": "2026-12-26T08:04:20Z",
@@ -567,12 +633,37 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.5.16",
-      "buildVersion": "0.5.16",
-      "versionDate": "2026-12-26T08:04:20Z",
-      "downloadURL": "https://github.com/fzn0x/mixmusic/releases/download/v0.5.16/mixmusic-0.5.16-ios.ipa",
+      "version": "0.5.17",
+      "buildVersion": "0.5.17",
+      "versionDate": "2026-12-30T16:38:47Z",
+      "downloadURL": "https://github.com/fzn0x/mixmusic/releases/download/v0.5.17/mixmusic-0.5.17-ios.ipa",
       "minOSVersion": "17.0",
-      "size": 35247694
+      "size": 36154546
+    },
+    {
+      "name": "Opal",
+      "bundleIdentifier": "com.debpalash.opal.ios",
+      "developerName": "OpalPlayer",
+      "subtitle": "音乐 · GitHub 开源 ★243",
+      "localizedDescription": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).\n\n开源项目：https://github.com/OpalPlayer/OpalPlayer（★243）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.debpalash.opal.ios.png",
+      "category": "music",
+      "versions": [
+        {
+          "version": "0.9.10",
+          "buildVersion": "910",
+          "date": "2026-12-06T13:14:38Z",
+          "downloadURL": "https://github.com/OpalPlayer/OpalPlayer/releases/download/v0.9.10/Opal-0.9.10-ios.ipa",
+          "size": 24743525,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.9.10",
+      "buildVersion": "910",
+      "versionDate": "2026-12-06T13:14:38Z",
+      "downloadURL": "https://github.com/OpalPlayer/OpalPlayer/releases/download/v0.9.10/Opal-0.9.10-ios.ipa",
+      "minOSVersion": "17.0",
+      "size": 24743525
     },
     {
       "name": "RHINE MUSIC DATABASE",
@@ -840,6 +931,31 @@
       "size": 614768
     },
     {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "subtitle": "侧载工具 · GitHub 开源 ★671",
+      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS, on TestFlight.\n\n开源项目：https://github.com/liuliuya2333/LiLite（★671）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.liuliuya.PiliNative.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.80",
+          "buildVersion": "105",
+          "date": "2026-12-16T09:35:29Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+          "size": 40195621,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.80",
+      "buildVersion": "105",
+      "versionDate": "2026-12-16T09:35:29Z",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+      "minOSVersion": "17.0",
+      "size": 40195621
+    },
+    {
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer",
@@ -932,6 +1048,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.9.1",
+          "buildVersion": "36",
+          "date": "2026-12-31T06:51:02Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+          "minOSVersion": "26.0",
+          "size": 21593961
+        },
+        {
           "version": "3.3",
           "buildVersion": "17",
           "date": "2026-12-29T16:38:53Z",
@@ -964,12 +1088,12 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.3",
-      "buildVersion": "17",
-      "versionDate": "2026-12-29T16:38:53Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+      "version": "3.9.1",
+      "buildVersion": "36",
+      "versionDate": "2026-12-31T06:51:02Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
       "minOSVersion": "26.0",
-      "size": 19581879
+      "size": 21593961
     },
     {
       "name": "Seal",
@@ -988,7 +1112,13 @@
           "minOSVersion": "17.4",
           "size": 34116962
         }
-      ]
+      ],
+      "version": "1.2.0",
+      "buildVersion": "6",
+      "versionDate": "2026-12-30T18:59:00Z",
+      "downloadURL": "https://files.catbox.moe/qwlijn.ipa",
+      "minOSVersion": "17.4",
+      "size": 34116962
     },
     {
       "name": "TrollApps",
