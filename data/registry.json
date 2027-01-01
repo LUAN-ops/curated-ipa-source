@@ -184,6 +184,21 @@
       "repo": "nspire-emus/firebird",
       "category": "games",
       "added": "2026-12-31"
+    },
+    "org.spotube.spotube.Spotube": {
+      "repo": "team-spotube/spotube",
+      "category": "music",
+      "added": "2027-01-01"
+    },
+    "com.spyou.zangetsu": {
+      "repo": "Spyou/Zangetsu",
+      "category": "entertainment",
+      "added": "2027-01-01"
+    },
+    "com.example.mame4ios": {
+      "repo": "yoshisuga/MAME4iOS",
+      "category": "games",
+      "added": "2027-01-01"
     }
   },
   "rejected": {
@@ -850,6 +865,70 @@
     "ipasimulator/ipasim": {
       "reason": "not pushed recently",
       "date": "2026-12-31"
+    },
+    "logoconsultantprize/sideloading": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2027-01-01"
+    },
+    "Varified/sideloading-software-catalog": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2027-01-01"
+    },
+    "victordedomenico/awesome-altstore": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2027-01-01"
+    },
+    "powenn/AltServer-Linux-ShellScript": {
+      "reason": "archived or fork",
+      "date": "2027-01-01"
+    },
+    "powenn/AltServer-LinuxGUI": {
+      "reason": "archived or fork",
+      "date": "2027-01-01"
+    },
+    "SideStore/Community-Source": {
+      "reason": "below star threshold",
+      "date": "2027-01-01"
+    },
+    "BartolomeoRusso9/altkeeper": {
+      "reason": "below star threshold",
+      "date": "2027-01-01"
+    },
+    "gorlev/stremio-altstore": {
+      "reason": "below star threshold",
+      "date": "2027-01-01"
+    },
+    "QuarkSources/quarksources.github.io": {
+      "reason": "archived or fork",
+      "date": "2027-01-01"
+    },
+    "bradleytechman/AltStore-Beginners-Guide": {
+      "reason": "archived or fork",
+      "date": "2027-01-01"
+    },
+    "shplash/IPAID": {
+      "reason": "below star threshold",
+      "date": "2027-01-01"
+    },
+    "cc158999/EnSign": {
+      "reason": "below star threshold",
+      "date": "2027-01-01"
+    },
+    "viktor-svirsky/tether": {
+      "reason": "below star threshold",
+      "date": "2027-01-01"
+    },
+    "Alzaden/PrisimBrowser": {
+      "reason": "below star threshold",
+      "date": "2027-01-01"
+    },
+    "DanTheMan827/ios-app-signer": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2027-01-01"
+    },
+    "SuperMarcus/NineAnimator": {
+      "reason": "archived or fork",
+      "date": "2027-01-01"
     }
   },
   "seen_repos": []

@@ -10,6 +10,15 @@
       "localizedDescription": "映匣（Yingxia）iOS 版 AltStore / SideStore 软件源。版本信息来自官方 releases.json，IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。",
       "versions": [
         {
+          "version": "1.8.72",
+          "buildVersion": "111",
+          "date": "2027-01-01T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.72/Yingxia-1.8.72-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "3D 音乐和书架；继续观看更清爽；字幕放进黑边；播放器更顺手；Apple TV 更好用；直播换台更直接；音乐更多玩法；漫画、小说与听书；Mac 触摸与拖动；修复与数据保护",
+          "size": 210733698
+        },
+        {
           "version": "1.8.71",
           "buildVersion": "110",
           "date": "2026-12-31T00:00:00Z",
@@ -89,23 +98,14 @@
           "minOSVersion": "17.0",
           "localizedDescription": "修复：触碰播放器时闪退；滑动后封面正常显示；Apple TV：用遥控器选集、找弹幕、换台；漫画：Komga、本地漫画文件和仿真翻页；小说显示插图，朗读不再停顿；视频播放列表；RSS 支持脚本、分类和搜索；从文件导入歌曲；搜索和设置更随心；弹幕和字幕更准确；播放、来源和其他修复",
           "size": 260469973
-        },
-        {
-          "version": "1.8.61",
-          "buildVersion": "100",
-          "date": "2026-12-22T00:00:00Z",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.61/Yingxia-1.8.61-ios.ipa",
-          "minOSVersion": "17.0",
-          "localizedDescription": "Apple TV 上的小说和漫画，重新设计；助手可以管理漫画、小说和音乐源；所有源按计划更新，并说明哪些失败；全新换源面板，作品可自定搜索；“现在观看”可加分类栏目，历史记录随你掌控；字幕优先级、隐藏极速线路，播放中直接选季；检测直播源，记住能播的线路；网盘漫画库与新章节角标；按网络设置音质、歌词模糊与播客新集提醒；小说：更易唤出菜单，阅读进度不再倒退；播放及其他修复",
-          "size": 259463961
         }
       ],
-      "version": "1.8.71",
-      "buildVersion": "110",
-      "versionDate": "2026-12-31T00:00:00Z",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.71/Yingxia-1.8.71-ios.ipa",
+      "version": "1.8.72",
+      "buildVersion": "111",
+      "versionDate": "2027-01-01T00:00:00Z",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.72/Yingxia-1.8.72-ios.ipa",
       "minOSVersion": "17.0",
-      "size": 210099193,
+      "size": 210733698,
       "category": "entertainment"
     },
     {
@@ -117,6 +117,14 @@
       "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/app.davish.mobile.png",
       "category": "developer",
       "versions": [
+        {
+          "version": "1.21.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T16:55:48Z",
+          "downloadURL": "https://github.com/2hjaito/davish/releases/download/v1.21.0/Davish-v1.21.0-ios-unsigned.ipa",
+          "minOSVersion": "16.0",
+          "size": 12392256
+        },
         {
           "version": "1.20.0",
           "buildVersion": "1",
@@ -134,12 +142,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.20.0",
+      "version": "1.21.0",
       "buildVersion": "1",
-      "versionDate": "2026-12-29T04:14:02Z",
-      "downloadURL": "https://github.com/2hjaito/davish/releases/download/v1.20.0/Davish-v1.20.0-ios-unsigned.ipa",
+      "versionDate": "2026-12-31T16:55:48Z",
+      "downloadURL": "https://github.com/2hjaito/davish/releases/download/v1.21.0/Davish-v1.21.0-ios-unsigned.ipa",
       "minOSVersion": "16.0",
-      "size": 12029983
+      "size": 12392256
     },
     {
       "name": "iSH",
@@ -300,6 +308,31 @@
       "size": 20792685
     },
     {
+      "name": "Zangetsu",
+      "bundleIdentifier": "com.spyou.zangetsu",
+      "developerName": "Spyou",
+      "subtitle": "视频娱乐 · GitHub 开源 ★745",
+      "localizedDescription": "Free, open-source app for anime, movies, series, manga and light novels — on Android, Android TV and iOS.. AppleTv(beta) Windows(beta) .\n\n开源项目：https://github.com/Spyou/Zangetsu（★745）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.spyou.zangetsu.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.3.6",
+          "buildVersion": "23903",
+          "date": "2026-12-27T11:29:28Z",
+          "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.9/Zangetsu-v2.3.6%2B23903-iOS.ipa",
+          "size": 70560158,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.3.6",
+      "buildVersion": "23903",
+      "versionDate": "2026-12-27T11:29:28Z",
+      "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.9/Zangetsu-v2.3.6%2B23903-iOS.ipa",
+      "minOSVersion": "15.0",
+      "size": 70560158
+    },
+    {
       "name": "Delta",
       "bundleIdentifier": "com.rileytestut.Delta",
       "developerName": "rileytestut",
@@ -398,6 +431,31 @@
       "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
       "minOSVersion": "15.5",
       "size": 316418382
+    },
+    {
+      "name": "MAME4iOS",
+      "bundleIdentifier": "com.example.mame4ios",
+      "developerName": "yoshisuga",
+      "subtitle": "游戏 · GitHub 开源 ★783",
+      "localizedDescription": "Multiple Arcade Machine Emulator for iOS, iPadOS, tvOS, macOS (Catalyst)\n\n开源项目：https://github.com/yoshisuga/MAME4iOS（★783）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.example.mame4ios.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2022.5",
+          "buildVersion": "2022.5",
+          "date": "2022-12-12T02:14:59Z",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+          "size": 52332306,
+          "minOSVersion": "13.4"
+        }
+      ],
+      "version": "2022.5",
+      "buildVersion": "2022.5",
+      "versionDate": "2022-12-12T02:14:59Z",
+      "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+      "minOSVersion": "13.4",
+      "size": 52332306
     },
     {
       "name": "PPSSPP",
@@ -567,6 +625,14 @@
       "category": "music",
       "versions": [
         {
+          "version": "1.6.7",
+          "buildVersion": "1.6.7",
+          "date": "2027-01-01T06:35:08Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.7/Audion-1.6.7-ios-unsigned.ipa",
+          "minOSVersion": "14.0",
+          "size": 14904032
+        },
+        {
           "version": "1.6.5",
           "buildVersion": "1.6.5",
           "date": "2026-12-26T16:31:19Z",
@@ -575,12 +641,12 @@
           "minOSVersion": "14.0"
         }
       ],
-      "version": "1.6.5",
-      "buildVersion": "1.6.5",
-      "versionDate": "2026-12-26T16:31:19Z",
-      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.5-6/Audion-1.6.5-6-ios-unsigned.ipa",
+      "version": "1.6.7",
+      "buildVersion": "1.6.7",
+      "versionDate": "2027-01-01T06:35:08Z",
+      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.7/Audion-1.6.7-ios-unsigned.ipa",
       "minOSVersion": "14.0",
-      "size": 12768937
+      "size": 14904032
     },
     {
       "name": "Kumone",
@@ -697,6 +763,31 @@
       "downloadURL": "https://github.com/Rhine-Music-Database/Rhine-Music-Database/releases/download/v2.3.25/RhineMusicDatabase-v2.3.25-ios-unsigned.ipa",
       "minOSVersion": "18.0",
       "size": 77276089
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "subtitle": "音乐 · GitHub 开源 ★51685",
+      "localizedDescription": "🎧 Open source music streaming app! Available for both desktop & mobile!\n\n开源项目：https://github.com/team-spotube/spotube（★51685）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/org.spotube.spotube.Spotube.png",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-25T16:44:32Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+          "size": 49096748,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0",
+      "buildVersion": "1",
+      "versionDate": "2026-12-25T16:44:32Z",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+      "minOSVersion": "15.0",
+      "size": 49096748
     },
     {
       "name": "Swift Radio",
@@ -1048,6 +1139,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.9.3",
+          "buildVersion": "38",
+          "date": "2026-12-31T15:19:43Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "minOSVersion": "26.0",
+          "size": 21661201
+        },
+        {
           "version": "3.9.1",
           "buildVersion": "36",
           "date": "2026-12-31T06:51:02Z",
@@ -1078,22 +1177,14 @@
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
           "minOSVersion": "26.0",
           "size": 17634007
-        },
-        {
-          "version": "2.7.1",
-          "buildVersion": "1",
-          "date": "2026-12-22T15:27:07Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-          "size": 8638961,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "3.9.1",
-      "buildVersion": "36",
-      "versionDate": "2026-12-31T06:51:02Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+      "version": "3.9.3",
+      "buildVersion": "38",
+      "versionDate": "2026-12-31T15:19:43Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
       "minOSVersion": "26.0",
-      "size": 21593961
+      "size": 21661201
     },
     {
       "name": "Seal",
