@@ -10,6 +10,15 @@
       "localizedDescription": "映匣（Yingxia）iOS 版 AltStore / SideStore 软件源。版本信息来自官方 releases.json，IPA 由官方服务器直连下载，本源不托管、不转存任何安装包。",
       "versions": [
         {
+          "version": "1.8.73",
+          "buildVersion": "112",
+          "date": "2027-01-02T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.73/Yingxia-1.8.73-ios.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "换一套布局，换一个样子；制作并分享自己的布局；播放器更顺手；发现页海报更清晰；B 站搜索可以筛选；Apple TV 更多功能；音乐、漫画与小说；订阅和片源更好管理；修复与数据保护",
+          "size": 211861763
+        },
+        {
           "version": "1.8.72",
           "buildVersion": "111",
           "date": "2027-01-01T00:00:00Z",
@@ -89,23 +98,14 @@
           "minOSVersion": "17.0",
           "localizedDescription": "iPhone 和 iPad 换上新播放器控件；为大屏重新设计：iPad 和 Mac；直播：边看边换台；收藏更好整理；点播源和搜索；下载、网盘视频和弹幕更快；小说、漫画和音乐；节日不再占位置；修复",
           "size": 261774001
-        },
-        {
-          "version": "1.8.63",
-          "buildVersion": "102",
-          "date": "2026-12-23T00:00:00Z",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.63/Yingxia-1.8.63-ios.ipa",
-          "minOSVersion": "17.0",
-          "localizedDescription": "修复：触碰播放器时闪退；滑动后封面正常显示；Apple TV：用遥控器选集、找弹幕、换台；漫画：Komga、本地漫画文件和仿真翻页；小说显示插图，朗读不再停顿；视频播放列表；RSS 支持脚本、分类和搜索；从文件导入歌曲；搜索和设置更随心；弹幕和字幕更准确；播放、来源和其他修复",
-          "size": 260469973
         }
       ],
-      "version": "1.8.72",
-      "buildVersion": "111",
-      "versionDate": "2027-01-01T00:00:00Z",
-      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.72/Yingxia-1.8.72-ios.ipa",
+      "version": "1.8.73",
+      "buildVersion": "112",
+      "versionDate": "2027-01-02T00:00:00Z",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.73/Yingxia-1.8.73-ios.ipa",
       "minOSVersion": "17.0",
-      "size": 210733698,
+      "size": 211861763,
       "category": "entertainment"
     },
     {
@@ -209,6 +209,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "6.5.2",
+          "buildVersion": "6.5.299",
+          "date": "2027-01-02T01:19:24Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "minOSVersion": "16.0",
+          "size": 49912613
+        },
+        {
           "version": "6.5.1",
           "buildVersion": "6.5.199",
           "date": "2026-12-30T00:22:07Z",
@@ -225,12 +233,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "6.5.1",
-      "buildVersion": "6.5.199",
-      "versionDate": "2026-12-30T00:22:07Z",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+      "version": "6.5.2",
+      "buildVersion": "6.5.299",
+      "versionDate": "2027-01-02T01:19:24Z",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
       "minOSVersion": "16.0",
-      "size": 49913460
+      "size": 49912613
     },
     {
       "name": "daisy",
@@ -256,6 +264,31 @@
       "downloadURL": "https://github.com/niuhuan/daisy/releases/download/v0.1.28/nosign.ipa",
       "minOSVersion": "12.0",
       "size": 21541440
+    },
+    {
+      "name": "Dartotsu",
+      "bundleIdentifier": "ani.aayush262.dartotsu",
+      "developerName": "aayush2622",
+      "subtitle": "视频娱乐 · GitHub 开源 ★617",
+      "localizedDescription": "A multiplatform tracking client based on Dantotsu\n\n开源项目：https://github.com/aayush2622/Dartotsu（★617）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/ani.aayush262.dartotsu.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "buildVersion": "1.2.2",
+          "date": "2026-11-24T18:50:07Z",
+          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
+          "size": 88947089,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.2.2",
+      "buildVersion": "1.2.2",
+      "versionDate": "2026-11-24T18:50:07Z",
+      "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
+      "minOSVersion": "15.0",
+      "size": 88947089
     },
     {
       "name": "Oneanime",
@@ -456,6 +489,31 @@
       "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
       "minOSVersion": "13.4",
       "size": 52332306
+    },
+    {
+      "name": "Manic EMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "developerName": "Manic-EMU",
+      "subtitle": "游戏 · GitHub 开源 ★748",
+      "localizedDescription": "Manic EMU is an all-in-one retro game emulator for iOS. It packs powerful features while keeping a clean, sleek UI and delivering buttery-smooth gameplay.\n\n开源项目：https://github.com/Manic-EMU/ManicEMU（★748）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.aoshuang.manicemu.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "5",
+          "date": "2027-01-01T04:44:58Z",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 354438899,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.1.1",
+      "buildVersion": "5",
+      "versionDate": "2027-01-01T04:44:58Z",
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+      "minOSVersion": "15.0",
+      "size": 354438899
     },
     {
       "name": "PPSSPP",
@@ -707,6 +765,31 @@
       "size": 36154546
     },
     {
+      "name": "Mornye",
+      "bundleIdentifier": "com.zarz.mornye",
+      "developerName": "mornyeapp",
+      "subtitle": "音乐 · GitHub 开源 ★9210",
+      "localizedDescription": "Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription.\n\n开源项目：https://github.com/mornyeapp/Mornye（★9210）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.zarz.mornye.png",
+      "category": "music",
+      "versions": [
+        {
+          "version": "5.6.7",
+          "buildVersion": "187",
+          "date": "2027-01-01T00:42:06Z",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.7/Mornye-v5.6.7-ios-unsigned.ipa",
+          "size": 46670471,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "5.6.7",
+      "buildVersion": "187",
+      "versionDate": "2027-01-01T00:42:06Z",
+      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.7/Mornye-v5.6.7-ios-unsigned.ipa",
+      "minOSVersion": "15.0",
+      "size": 46670471
+    },
+    {
       "name": "Opal",
       "bundleIdentifier": "com.debpalash.opal.ios",
       "developerName": "OpalPlayer",
@@ -915,6 +998,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.4.0",
+          "buildVersion": "33",
+          "date": "2027-01-01T15:31:57Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
+          "minOSVersion": "17.4",
+          "size": 26269612
+        },
+        {
           "version": "3.3.0",
           "buildVersion": "32",
           "date": "2026-12-29T18:24:22Z",
@@ -939,12 +1030,12 @@
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.3.0",
-      "buildVersion": "32",
-      "versionDate": "2026-12-29T18:24:22Z",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
+      "version": "3.4.0",
+      "buildVersion": "33",
+      "versionDate": "2027-01-01T15:31:57Z",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
       "minOSVersion": "17.4",
-      "size": 25553481
+      "size": 26269612
     },
     {
       "name": "DLiPA",
@@ -995,6 +1086,31 @@
       "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
       "minOSVersion": "16.0",
       "size": 14207944
+    },
+    {
+      "name": "Freeside",
+      "bundleIdentifier": "com.freeside.app",
+      "developerName": "enzoreael",
+      "subtitle": "侧载工具 · GitHub 开源 ★562",
+      "localizedDescription": "On-device IPA signer and installer for iPhone, powered by lara-f2 / lara-nonce\n\n开源项目：https://github.com/enzoreael/freeside（★562）。IPA 来自该项目 GitHub Releases 官方资产，本源只收录链接、不转存安装包。侧载前请自行确认来源可信。",
+      "iconURL": "https://raw.githubusercontent.com/LUAN-ops/curated-ipa-source/main/icons/com.freeside.app.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "16",
+          "date": "2027-01-01T18:36:29Z",
+          "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
+          "size": 8600553,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.2",
+      "buildVersion": "16",
+      "versionDate": "2027-01-01T18:36:29Z",
+      "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa",
+      "minOSVersion": "26.0",
+      "size": 8600553
     },
     {
       "name": "LBox",
@@ -1139,6 +1255,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.9.11",
+          "buildVersion": "46",
+          "date": "2027-01-02T04:52:51Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+          "minOSVersion": "26.0",
+          "size": 22918640
+        },
+        {
           "version": "3.9.3",
           "buildVersion": "38",
           "date": "2026-12-31T15:19:43Z",
@@ -1169,22 +1293,14 @@
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
           "minOSVersion": "26.0",
           "size": 19092895
-        },
-        {
-          "version": "3.0.2",
-          "buildVersion": "2",
-          "date": "2026-12-27T13:17:34Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
-          "minOSVersion": "26.0",
-          "size": 17634007
         }
       ],
-      "version": "3.9.3",
-      "buildVersion": "38",
-      "versionDate": "2026-12-31T15:19:43Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+      "version": "3.9.11",
+      "buildVersion": "46",
+      "versionDate": "2027-01-02T04:52:51Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
       "minOSVersion": "26.0",
-      "size": 21661201
+      "size": 22918640
     },
     {
       "name": "Seal",

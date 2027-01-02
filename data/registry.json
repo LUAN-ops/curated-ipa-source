@@ -199,6 +199,26 @@
       "repo": "yoshisuga/MAME4iOS",
       "category": "games",
       "added": "2027-01-01"
+    },
+    "com.freeside.app": {
+      "repo": "enzoreael/freeside",
+      "category": "utilities",
+      "added": "2027-01-02"
+    },
+    "com.zarz.mornye": {
+      "repo": "mornyeapp/Mornye",
+      "category": "music",
+      "added": "2027-01-02"
+    },
+    "ani.aayush262.dartotsu": {
+      "repo": "aayush2622/Dartotsu",
+      "category": "entertainment",
+      "added": "2027-01-02"
+    },
+    "com.aoshuang.manicemu": {
+      "repo": "Manic-EMU/ManicEMU",
+      "category": "games",
+      "added": "2027-01-02"
     }
   },
   "rejected": {
@@ -929,6 +949,14 @@
     "SuperMarcus/NineAnimator": {
       "reason": "archived or fork",
       "date": "2027-01-01"
+    },
+    "AudioKit/AudioKit": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2027-01-02"
+    },
+    "achimala/superdream": {
+      "reason": "no .ipa asset in latest release",
+      "date": "2027-01-02"
     }
   },
   "seen_repos": []
